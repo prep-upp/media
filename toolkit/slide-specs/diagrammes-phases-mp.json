@@ -1,0 +1,11 @@
+{"name": "diagrammes-phases-mp",
+ "pages": ["/home/user/media-work/docs/diagphases/f-1.png", "/home/user/media-work/docs/diagphases/f-3.png", "/home/user/media-work/docs/diagphases/f-4.png"],
+ "labels": ["Clapeyron · Fusion · Point triple", "Potentiel chimique · Changements d'état", "Diagramme (P, T) de l'eau · Variance"],
+ "pill": "Résumé manuscrit · MP 2ème année · Chimie",
+ "title_html": "Diagrammes de phase : <span class=\"grad-text\">l'essentiel</span>",
+ "chips": ["Clapeyron", "Point triple", "Point critique", "Potentiel chimique", "Variance"],
+ "meta": "Résumé manuscrit · 3 pages",
+ "end_title_html": "D'autres résumés, cours et TD <span class=\"grad-text\">par filière</span>",
+ "end_more": "MP, PC, T, BG · 1ère et 2ème année",
+ "credit": "Résumé : Diagrammes de phase de corps purs (MP 2) · partagé sur prep-upp.com/ressources",
+ "crop": [0.02, 0.015, 0.98, 0.985]}

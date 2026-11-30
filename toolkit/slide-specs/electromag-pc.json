@@ -1,0 +1,11 @@
+{"name": "electromag-pc",
+ "pages": ["/home/user/media-work/docs/electromag/f-01.png", "/home/user/media-work/docs/electromag/f-02.png", "/home/user/media-work/docs/electromag/f-03.png", "/home/user/media-work/docs/electromag/f-04.png", "/home/user/media-work/docs/electromag/f-05.png", "/home/user/media-work/docs/electromag/f-06.png"],
+ "labels": ["Théorème de Gauss", "Théorème d'Ampère · Densité de courant", "Régime variable · Conservation de la charge", "Maxwell-Gauss", "Maxwell-Ampère · Courant de déplacement", "Maxwell-Faraday · Énergie électromagnétique"],
+ "pill": "Cours manuscrit · PC 2ème année · Physique",
+ "title_html": "Les équations de <span class=\"grad-text\">Maxwell</span> en 6 pages",
+ "chips": ["Gauss", "Ampère", "Conservation de la charge", "Maxwell-Faraday", "Courant de déplacement", "Énergie"],
+ "meta": "Notes manuscrites · 6 pages",
+ "end_title_html": "D'autres cours, résumés et TD <span class=\"grad-text\">par filière</span>",
+ "end_more": "MP, PC, T, BG · 1ère et 2ème année",
+ "credit": "Cours : Électromagnétisme (PC 2) · partagé sur prep-upp.com/ressources",
+ "crop": [0.02, 0.015, 0.98, 0.955]}
