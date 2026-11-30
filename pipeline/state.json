@@ -35,7 +35,10 @@
     "Buffer free plan: first comments are not available (paid feature), so the pinned-comment experiment cannot be automated.",
     "23 Nov: the first TikTok photo slideshow (MP algorithms sheet, trending sound added by Rayen) beat every video: 4.37 s average watched vs 1.8-3.2 s, 244 views in <2 days, 2 shares. Payoff-first video opening (Exam chapters) stayed at 1.81 s. Students engage more with real study documents than with site demos.",
     "Facebook: photo carousels get almost no reach (1 impression) while video reels get ~200-260; Instagram carousel metrics are not available through Buffer.",
-    "26 Nov: the relatable-question hook (Learning methods) also stayed at 1.79 s. Hooks do not move site-demo videos (1.8-2.0 s for 5 in a row); the slideshow is at 4.25 s. Next: test a video made like a slideshow (information cards, no site UI) before dropping site demos."
+    "26 Nov: the relatable-question hook (Learning methods) also stayed at 1.79 s. Hooks do not move site-demo videos (1.8-2.0 s for 5 in a row); the slideshow is at 4.25 s. Next: test a video made like a slideshow (information cards, no site UI) before dropping site demos.",
+    "30 Nov: 3 out of 3 TikTok slideshows (3.5-4.3 s watched, 150-260 views, 1-2 shares each) beat every video (1.8-2.1 s). Switched to 2 slideshows + 1 video per week. Handwritten colour notes work well; photographed book pages (fingers, book layout) and published books are avoided.",
+    "Photo carousels get almost no reach on Instagram and Facebook through Buffer (0-7); their value is on TikTok. Facebook video reels still reach ~230-250.",
+    "The container can be reset between runs (site repo and ACE-Step model wiped): setup.sh now re-clones the site; the model reinstall takes ~10 min."
   ],
   "videos": [
     {
@@ -307,6 +310,48 @@
         "instagram": "6b0927f7049983dcfb95be80",
         "facebook": "6b092801658222306cec7d82"
       }
+    },
+    {
+      "file": "slides/electromag-pc/",
+      "tool": "ressources",
+      "kind": "photo slideshow (carousel)",
+      "slot": "sat 2026-12-05 14:00",
+      "nom": "PC electromagnetism (Maxwell)",
+      "match": "Tu connais les 4 équations de Maxwell par cœur ?",
+      "duree_s": null,
+      "accroche": "cover title + chapter chips + Swipe",
+      "musique": "TikTok: trending sound added by Rayen",
+      "source_document": "Électromagnétisme - Cours - PC (handwritten, pages 1-6), prep-upp.com/ressources",
+      "buffer_posts": {
+        "instagram": "6b0d4cd23810c4125b855795",
+        "facebook": "6b0d5207b03893a75eaa9d0f",
+        "tiktok": "6b0d521e0f6711dbb3226734 (reminder)"
+      },
+      "tiktok": {
+        "type": "photos",
+        "status": "Buffer reminder: Rayen adds the sound and posts"
+      }
+    },
+    {
+      "file": "slides/diagrammes-phases-mp/",
+      "tool": "ressources",
+      "kind": "photo slideshow (carousel)",
+      "slot": "sun 2026-12-06 13:00",
+      "nom": "MP phase diagrams",
+      "match": "Tu sais lire un diagramme de phase sans te tromper ?",
+      "duree_s": null,
+      "accroche": "cover title + chapter chips + Swipe",
+      "musique": "TikTok: trending sound added by Rayen",
+      "source_document": "Diagrammes de phase de corps purs - Résumé manuscrit - MP (pages 1, 3, 4), prep-upp.com/ressources",
+      "buffer_posts": {
+        "instagram": "6b0d56b47b482bded42d306c",
+        "facebook": "6b0d57907b482bded42df65a",
+        "tiktok": "6b0d57a39d8d27bfa803b504 (reminder)"
+      },
+      "tiktok": {
+        "type": "photos",
+        "status": "Buffer reminder: Rayen adds the sound and posts"
+      }
     }
   ],
   "music_used": [
@@ -541,12 +586,47 @@
           }
         },
         "verdict": "5 site-demo videos in a row sit at 1.8-2.0 s on TikTok whatever the hook (number, payoff, relatable question). The one slideshow holds 4.25 s and has the most views (253). The site-demo format itself is the problem, not the hook."
+      },
+      {
+        "measured": "2026-11-30 (routine)",
+        "slideshows TikTok (posted by Rayen with trending sounds)": {
+          "fiche-algos-mp (9 days)": {
+            "views": 260,
+            "avg_watch_s": 4.27,
+            "shares": 2
+          },
+          "genetique-bg (2 days)": {
+            "views": 224,
+            "avg_watch_s": 4.02,
+            "likes": 14,
+            "shares": 2
+          },
+          "memento-sql (1 day)": {
+            "views": 151,
+            "avg_watch_s": 3.48,
+            "shares": 1,
+            "comments": 1
+          }
+        },
+        "videos TikTok": {
+          "apprendre (5 days)": {
+            "views": 159,
+            "avg_watch_s": 2.1
+          },
+          "chapitres (8 days)": {
+            "views": 136,
+            "avg_watch_s": 1.83
+          }
+        },
+        "carousels IG/FB": "near zero: IG 0 views reported, FB 2-7 impressions per carousel; FB video reels reach ~230-250",
+        "comments": "first real comment: Facebook Exam chapters video (\"Pc\"), Rayen answered with the PC chapters; 1 TikTok comment on the SQL slideshow",
+        "verdict": "Over 2 weeks, 3/3 TikTok slideshows hold 3.5-4.3 s vs 1.8-2.1 s for every video, with more likes and shares. Rule met: switch to 2 slideshows + 1 video per week."
       }
     ]
   },
   "strategy": {
     "current": [
-      "Slideshows of real documents from prep-upp.com/ressources are the strongest format (TikTok 4.4 s vs ~2 s for videos): this week 2 slideshows (Sat, Sun) + 1 video (Wed), one post per day; confirm over the next weeks before making it permanent",
+      "Weekly mix: 2 slideshows (Sat 14:00, Sun 13:00) + 1 video (Wed 20:00), one post per day. Slideshows = real documents from prep-upp.com/ressources, TikTok posted by Rayen with a trending sound.",
       "Videos: stop filming the site UI as the main content; test information-card videos (one saveable fact per beat, like a slideshow) starting Wed 2 Dec",
       "First frame: the real app on screen plus a big number, with no title card (being tested on Places 2026)",
       "Hook: motion or a number on screen in the first second (never a text-only screen)",
@@ -573,7 +653,8 @@
       "2026-11-15: back to music inside the video, now original tracks generated with ACE-Step 1.5 in the style of that week's viral songs (no default style). Places uses a UK house track inspired by \"Ramalama (Bang Bang)\".",
       "19 Nov 2026: payoff-first hook (Exam chapters), question as caption first line kept; pinned-comment experiment dropped (needs paid Buffer plan).",
       "23 Nov 2026 (routine): week of 25-29 Nov = 1 video (Wed) + 2 slideshows (Sat, Sun), after the first slideshow beat every video on TikTok watch time.",
-      "26 Nov 2026 (routine): site-demo hooks exhausted (all ~1.9 s); Wed 2 Dec becomes an information-card video built from the chapters data."
+      "26 Nov 2026 (routine): site-demo hooks exhausted (all ~1.9 s); Wed 2 Dec becomes an information-card video built from the chapters data.",
+      "30 Nov 2026 (routine): switched to 2 slideshows + 1 video per week after 2 weeks of data (slideshows ~2x the watch time of videos on TikTok)."
     ]
   },
   "dashboard": {
@@ -613,7 +694,9 @@
   "slideshow_docs_used": [
     "Algorithmes à connaître - Fiche (Mementos)",
     "Génétique 2 (résumé)",
-    "Mémento SQL - Fiche (Mementos)"
+    "Mémento SQL - Fiche (Mementos)",
+    "Électromagnétisme - Cours - PC",
+    "Diagrammes de phase de corps purs - Résumé manuscrit - MP"
   ],
   "slideshow_tools": "toolkit/make_slides.py <spec.json> (specs in toolkit/slide-specs/) + node shoot-slides.cjs <outdir> slides-<name>; toolkit/fixscan.py cleans phone scans (most BG résumés are CamScanner photos). Dense typed pages: split into halves with card_css width-fixed cards.",
   "rotation_done": [
@@ -623,5 +706,10 @@
     "places 2026",
     "chapitres du concours",
     "apprendre à apprendre"
+  ],
+  "slideshow_docs_rejected": [
+    "Atomistique - Révision - PC (photographed book chapter with fingers in frame)",
+    "Chimie organique 2 (résumé) BG (blue-tinted CamScanner, 91 pages)",
+    "Résumé en 30 fiches (Daniel Fredon) PC/PT: published book, avoid"
   ]
 }
