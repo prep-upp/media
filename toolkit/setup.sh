@@ -8,7 +8,8 @@ SITE=/home/user/rayenhassine007/prep-up
 WORK=$SITE/brag-output/work
 ACE=/home/user/ace15
 
-# 1. site build (the videos film the real built site)
+# 1. site build (the videos film the real built site); re-clone the site repo if the container was reset
+[ -d $SITE/.git ] || { mkdir -p $(dirname $SITE) && git clone -q https://github.com/rayenhassine007/prep-up.git $SITE; }
 cd $SITE
 git pull -q --ff-only || true
 [ -d node_modules ] || npm ci --silent
