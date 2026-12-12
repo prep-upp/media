@@ -792,7 +792,7 @@
     "mode": "autonomous: analytics, plan, make and schedule videos (Wed, Sun) and slideshows (Sat), pick the music, update dashboard, one push notification",
     "since": "2026-11-19",
     "asked_by": "Rayen: \"make this as a routine, just do what feels right\"",
-    "status": "DISABLED by the system on 2026-12-01 (ended_reason account_contained). Runs are done manually when Rayen asks."
+    "status": "ACTIVE again since 2026-12-12 (Rayen re-enabled it on claude.ai). Prompt updated: Wed = information-card video, Sat + Sun = document slideshows; one post at a time with duplicate checks."
   },
   "slideshow_source_rule": {
     "since": "2026-11-21",
