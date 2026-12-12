@@ -38,7 +38,8 @@
     "26 Nov: the relatable-question hook (Learning methods) also stayed at 1.79 s. Hooks do not move site-demo videos (1.8-2.0 s for 5 in a row); the slideshow is at 4.25 s. Next: test a video made like a slideshow (information cards, no site UI) before dropping site demos.",
     "30 Nov: 3 out of 3 TikTok slideshows (3.5-4.3 s watched, 150-260 views, 1-2 shares each) beat every video (1.8-2.1 s). Switched to 2 slideshows + 1 video per week. Handwritten colour notes work well; photographed book pages (fingers, book layout) and published books are avoided.",
     "Photo carousels get almost no reach on Instagram and Facebook through Buffer (0-7); their value is on TikTok. Facebook video reels still reach ~230-250.",
-    "The container can be reset between runs (site repo and ACE-Step model wiped): setup.sh now re-clones the site; the model reinstall takes ~10 min."
+    "The container can be reset between runs (site repo and ACE-Step model wiped): setup.sh now re-clones the site; the model reinstall takes ~10 min.",
+    "12 Dec: information-card video (10/10) reached 2.47 s and 2 comments, vs 1.2-1.5 s for site demos. Videos stay as data cards from the chapters data. The routine was disabled by the system on 1 Dec (account_contained): no posts were scheduled 7-13 Dec."
   ],
   "videos": [
     {
@@ -352,6 +353,74 @@
         "type": "photos",
         "status": "Buffer reminder: Rayen adds the sound and posts"
       }
+    },
+    {
+      "file": "videos/prepup-physique-top.mp4",
+      "tool": "chapitres du concours (data cards)",
+      "kind": "information-card video",
+      "slot": "wed 2026-12-16 20:00",
+      "nom": "Physics top chapters",
+      "match": "Quels chapitres de physique tombent le plus au concours ?",
+      "duree_s": 15.5,
+      "accroche": "\"Physique · Les chapitres qui tombent le plus\" + MP card on frame 0; year chips lit only for sessions where the chapter came up",
+      "musique": "Original AI R&B-pop (inspired by TikTok 2026 song of the year, Ariana Grande \"hate that i made you love me\"), ACE-Step 1.5",
+      "music_generated": {
+        "model": "ACE-Step 1.5 turbo",
+        "caption": "Viral TikTok R&B pop, smooth confident groove, crisp snappy drums with finger snaps, warm deep bass, lush airy synth chords, breathy vocal chops, glossy modern polished mix",
+        "bpm": 120,
+        "key": "F minor",
+        "seed": 2027,
+        "inspired_by": "TikTok 2026 year-end top song: style only",
+        "wav": "music/physique-top-rnb.wav",
+        "chosen_by": "clearest beat (0.72 @0.5 s, 0.82 @1 s)"
+      },
+      "buffer_posts": {
+        "tiktok": "6b1d4639f30f22d706c8940f",
+        "instagram": "6b1d463c669944ad5fd4f4a9",
+        "facebook": "6b1d4641669944ad5fd4f758"
+      }
+    },
+    {
+      "file": "slides/automatique-t/",
+      "tool": "ressources",
+      "kind": "photo slideshow (carousel)",
+      "slot": "sat 2026-12-19 14:00",
+      "nom": "T automatique & conception",
+      "match": "Tu sais faire un diagramme FAST sans regarder ton cours ?",
+      "duree_s": null,
+      "accroche": "cover title + chips + Swipe",
+      "musique": "TikTok: trending sound added by Rayen",
+      "source_document": "Automatique et conception - Résumé - PC/PT (handwritten, pages 1-6), prep-upp.com/ressources",
+      "buffer_posts": {
+        "instagram": "6b1d44c5669944ad5fd41a9a",
+        "facebook": "6b1d44d1f30f22d706c7b569",
+        "tiktok": "6b1d44fcbc9ba00e3267e40a (reminder)"
+      },
+      "tiktok": {
+        "type": "photos",
+        "status": "Buffer reminder"
+      }
+    },
+    {
+      "file": "slides/biochimie-bg/",
+      "tool": "ressources",
+      "kind": "photo slideshow (carousel)",
+      "slot": "sun 2026-12-20 13:00",
+      "nom": "BG amino acids & peptides",
+      "match": "Tu connais les 20 acides aminés et leur pHi ?",
+      "duree_s": null,
+      "accroche": "cover title + chips + Swipe",
+      "musique": "TikTok: trending sound added by Rayen",
+      "source_document": "Biochimie (résumé) BG 2 (handwritten, pages 1-5 and 7), prep-upp.com/ressources",
+      "buffer_posts": {
+        "instagram": "6b1d4509e4127730e1601b50",
+        "facebook": "6b1d4510bc9ba00e3267efb5",
+        "tiktok": "6b1d45176424bceeb218ed8d (reminder)"
+      },
+      "tiktok": {
+        "type": "photos",
+        "status": "Buffer reminder"
+      }
     }
   ],
   "music_used": [
@@ -363,7 +432,8 @@
     "ACE-Step UK house (inspired by Ramalama) – places-2026",
     "ACE-Step dance-pop (inspired by Housewife) – chapitres",
     "ACE-Step Latin pop / moombahton – apprendre",
-    "ACE-Step Brazilian funk montagem – dix-sur-dix"
+    "ACE-Step Brazilian funk montagem – dix-sur-dix",
+    "ACE-Step R&B-pop – physique-top"
   ],
   "analytics": {
     "how": "Before each new video: pull sent posts with metrics from Buffer, record them per video and platform, compare videos, then update 'lessons' and 'strategy'. Metrics refresh about daily: treat posts younger than 48 h as preliminary.",
@@ -621,6 +691,43 @@
         "carousels IG/FB": "near zero: IG 0 views reported, FB 2-7 impressions per carousel; FB video reels reach ~230-250",
         "comments": "first real comment: Facebook Exam chapters video (\"Pc\"), Rayen answered with the PC chapters; 1 TikTok comment on the SQL slideshow",
         "verdict": "Over 2 weeks, 3/3 TikTok slideshows hold 3.5-4.3 s vs 1.8-2.1 s for every video, with more likes and shares. Rule met: switch to 2 slideshows + 1 video per week."
+      },
+      {
+        "measured": "2026-12-12 (manual run, routine disabled by the system on 1 Dec: ended_reason account_contained)",
+        "tiktok": {
+          "genetique-bg slideshow": {
+            "views": 332,
+            "avg_watch_s": 3.77,
+            "shares": 2
+          },
+          "electromag-pc slideshow": {
+            "views": 348,
+            "avg_watch_s": 3.51,
+            "comments": 1
+          },
+          "diagrammes-phases-mp slideshow": {
+            "views": 303,
+            "avg_watch_s": 3.22
+          },
+          "memento-sql slideshow": {
+            "views": 238,
+            "avg_watch_s": 4.19
+          },
+          "dix-sur-dix card video": {
+            "views": 216,
+            "avg_watch_s": 2.47,
+            "comments": 2
+          },
+          "apprendre site video": {
+            "views": 176,
+            "avg_watch_s": 1.51
+          },
+          "chapitres site video": {
+            "views": 141,
+            "avg_watch_s": 1.24
+          }
+        },
+        "verdict": "Slideshows stay ahead (3.2-4.2 s, 238-348 views). The card video (2.47 s, 2 comments) is the best video so far, ~65% above site demos: keep videos as information cards."
       }
     ]
   },
@@ -684,7 +791,8 @@
     "schedule": "Mon and Thu 10:12 Africa/Tunis",
     "mode": "autonomous: analytics, plan, make and schedule videos (Wed, Sun) and slideshows (Sat), pick the music, update dashboard, one push notification",
     "since": "2026-11-19",
-    "asked_by": "Rayen: \"make this as a routine, just do what feels right\""
+    "asked_by": "Rayen: \"make this as a routine, just do what feels right\"",
+    "status": "DISABLED by the system on 2026-12-01 (ended_reason account_contained). Runs are done manually when Rayen asks."
   },
   "slideshow_source_rule": {
     "since": "2026-11-21",
@@ -696,7 +804,9 @@
     "Génétique 2 (résumé)",
     "Mémento SQL - Fiche (Mementos)",
     "Électromagnétisme - Cours - PC",
-    "Diagrammes de phase de corps purs - Résumé manuscrit - MP"
+    "Diagrammes de phase de corps purs - Résumé manuscrit - MP",
+    "Automatique et conception - Résumé",
+    "Biochimie (résumé)"
   ],
   "slideshow_tools": "toolkit/make_slides.py <spec.json> (specs in toolkit/slide-specs/) + node shoot-slides.cjs <outdir> slides-<name>; toolkit/fixscan.py cleans phone scans (most BG résumés are CamScanner photos). Dense typed pages: split into halves with card_css width-fixed cards.",
   "rotation_done": [
