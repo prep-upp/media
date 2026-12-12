@@ -1,0 +1,11 @@
+{"name": "automatique-t",
+ "pages": ["/home/user/media-work/docs/automatique/g-01.png", "/home/user/media-work/docs/automatique/g-02.png", "/home/user/media-work/docs/automatique/g-03.png", "/home/user/media-work/docs/automatique/g-04.png", "/home/user/media-work/docs/automatique/g-05.png", "/home/user/media-work/docs/automatique/g-06.png"],
+ "labels": ["Logique combinatoire · Karnaugh", "Portes NAND et NOR", "Analyse fonctionnelle · Bête à cornes · Pieuvre", "Diagramme FAST", "SADT", "Chaîne d'énergie · Chaîne d'information"],
+ "pill": "Résumé manuscrit · T / PT · Sciences industrielles",
+ "title_html": "Automatique et conception <span class=\"grad-text\">en 6 pages</span>",
+ "chips": ["Karnaugh", "NAND · NOR", "Bête à cornes", "FAST", "SADT", "Chaîne d'énergie"],
+ "meta": "Résumé manuscrit · 6 pages",
+ "end_title_html": "D'autres résumés, cours et TD <span class=\"grad-text\">par filière</span>",
+ "end_more": "MP, PC, T, BG · 1ère et 2ème année",
+ "credit": "Résumé : Automatique et conception (T / PT) · partagé sur prep-upp.com/ressources",
+ "crop": [0.02, 0.015, 0.98, 0.975]}
