@@ -39,7 +39,8 @@
     "30 Nov: 3 out of 3 TikTok slideshows (3.5-4.3 s watched, 150-260 views, 1-2 shares each) beat every video (1.8-2.1 s). Switched to 2 slideshows + 1 video per week. Handwritten colour notes work well; photographed book pages (fingers, book layout) and published books are avoided.",
     "Photo carousels get almost no reach on Instagram and Facebook through Buffer (0-7); their value is on TikTok. Facebook video reels still reach ~230-250.",
     "The container can be reset between runs (site repo and ACE-Step model wiped): setup.sh now re-clones the site; the model reinstall takes ~10 min.",
-    "12 Dec: information-card video (10/10) reached 2.47 s and 2 comments, vs 1.2-1.5 s for site demos. Videos stay as data cards from the chapters data. The routine was disabled by the system on 1 Dec (account_contained): no posts were scheduled 7-13 Dec."
+    "12 Dec: information-card video (10/10) reached 2.47 s and 2 comments, vs 1.2-1.5 s for site demos. Videos stay as data cards from the chapters data. The routine was disabled by the system on 1 Dec (account_contained): no posts were scheduled 7-13 Dec.",
+    "17 Dec: the Buffer connector can stay broken in a long-lived session after a reconnect; a fresh session (create_session) loads it. If Buffer tools fail in the routine, start a fresh session to do the Buffer steps."
   ],
   "videos": [
     {
@@ -442,7 +443,12 @@
         "wav": "music/maths-top-festive.wav",
         "chosen_by": "clearest beat (0.77 @0.5 s, 0.88 @1 s)"
       },
-      "buffer_posts": "NOT SCHEDULED YET: Buffer tools unavailable on 2026-12-17 (connector needs re-sign-in). Schedule on TikTok (isAiGenerated), Instagram reel (isAiGenerated), Facebook reel for Wed 23 Dec 20:00 as soon as Buffer works.",
+      "buffer_posts": {
+        "tiktok": "6b23b42c048c522fefc3e3d9",
+        "instagram": "6b23b4320d84800b18c5b01f",
+        "facebook": "6b23b438f4c0163f439b2258",
+        "asset": "6b23b42035ec1f7421170e41"
+      },
       "caption_fr": "Quels chapitres de maths tombent le plus au concours ? 📐\n\n→ MP : suites et séries de fonctions (9/10), intégration (8/10)\n→ PC et T : intégrales à paramètre (10/10), espaces euclidiens (8/10)\n→ BG : probabilités (10/10), algèbre linéaire (7/10)\n→ Tous les chapitres, épreuve par épreuve · prep-upp.com (lien en bio)\n\nEnregistre et envoie à ton binôme 📌\n\n#prepa #maths #concours #classeprepa #concoursingenieur #revisions"
     }
   ],
