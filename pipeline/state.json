@@ -421,6 +421,29 @@
         "type": "photos",
         "status": "Buffer reminder"
       }
+    },
+    {
+      "file": "videos/prepup-maths-top.mp4",
+      "tool": "chapitres du concours (data cards)",
+      "kind": "information-card video",
+      "slot": "wed 2026-12-23 20:00",
+      "nom": "Maths top chapters",
+      "match": "Quels chapitres de maths tombent le plus au concours ?",
+      "duree_s": 15.5,
+      "accroche": "\"Maths · Les chapitres qui tombent le plus\" + MP card on frame 0",
+      "musique": "Original AI festive pop (December holiday trend), ACE-Step 1.5",
+      "music_generated": {
+        "model": "ACE-Step 1.5 turbo",
+        "caption": "Viral TikTok upbeat festive pop, bright sleigh bells and glockenspiel, punchy four-on-the-floor drums with claps, bouncy bass, warm synth chords, cheerful catchy hook, holiday party energy, polished modern mix",
+        "bpm": 120,
+        "key": "C major",
+        "seed": 88,
+        "inspired_by": "December holiday songs trending on TikTok: style only",
+        "wav": "music/maths-top-festive.wav",
+        "chosen_by": "clearest beat (0.77 @0.5 s, 0.88 @1 s)"
+      },
+      "buffer_posts": "NOT SCHEDULED YET: Buffer tools unavailable on 2026-12-17 (connector needs re-sign-in). Schedule on TikTok (isAiGenerated), Instagram reel (isAiGenerated), Facebook reel for Wed 23 Dec 20:00 as soon as Buffer works.",
+      "caption_fr": "Quels chapitres de maths tombent le plus au concours ? 📐\n\n→ MP : suites et séries de fonctions (9/10), intégration (8/10)\n→ PC et T : intégrales à paramètre (10/10), espaces euclidiens (8/10)\n→ BG : probabilités (10/10), algèbre linéaire (7/10)\n→ Tous les chapitres, épreuve par épreuve · prep-upp.com (lien en bio)\n\nEnregistre et envoie à ton binôme 📌\n\n#prepa #maths #concours #classeprepa #concoursingenieur #revisions"
     }
   ],
   "music_used": [
@@ -433,7 +456,8 @@
     "ACE-Step dance-pop (inspired by Housewife) – chapitres",
     "ACE-Step Latin pop / moombahton – apprendre",
     "ACE-Step Brazilian funk montagem – dix-sur-dix",
-    "ACE-Step R&B-pop – physique-top"
+    "ACE-Step R&B-pop – physique-top",
+    "ACE-Step festive pop – maths-top"
   ],
   "analytics": {
     "how": "Before each new video: pull sent posts with metrics from Buffer, record them per video and platform, compare videos, then update 'lessons' and 'strategy'. Metrics refresh about daily: treat posts younger than 48 h as preliminary.",
@@ -728,6 +752,10 @@
           }
         },
         "verdict": "Slideshows stay ahead (3.2-4.2 s, 238-348 views). The card video (2.47 s, 2 comments) is the best video so far, ~65% above site demos: keep videos as information cards."
+      },
+      {
+        "measured": "2026-12-14 and 2026-12-17 (routine)",
+        "status": "Buffer connector unavailable (needs re-sign-in): no analytics read, nothing scheduled. Wed 23 Dec maths card video prepared and pushed, waiting to be scheduled."
       }
     ]
   },
