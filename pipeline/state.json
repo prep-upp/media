@@ -1,859 +1,948 @@
 {
-  "about": "Weekly Prep'Up reel pipeline. One video per Buffer slot, queued to TikTok, Instagram and Facebook. Every video gets a music combination (style + key) never used before.",
-  "buffer": {
-    "organizationId": "6ae9c754135f5d01e8c25878",
-    "channels": {
-      "tiktok": "6af0ecda62b70b94b0c4d7e1",
-      "instagram": "6ae9cad5e29c69a171494a6c",
-      "facebook": "6ae9cb88e29c69a171494f53"
-    },
-    "slots": [
-      "wed 20:00",
-      "sat 14:00",
-      "sun 13:00"
+ "about": "Weekly Prep'Up reel pipeline. One video per Buffer slot, queued to TikTok, Instagram and Facebook. Every video gets a music combination (style + key) never used before.",
+ "buffer": {
+  "organizationId": "6ae9c754135f5d01e8c25878",
+  "channels": {
+   "tiktok": "6af0ecda62b70b94b0c4d7e1",
+   "instagram": "6ae9cad5e29c69a171494a6c",
+   "facebook": "6ae9cb88e29c69a171494f53"
+  },
+  "slots": [
+   "wed 20:00",
+   "sat 14:00",
+   "sun 13:00"
+  ],
+  "timezone": "Africa/Tunis"
+ },
+ "rotation": [
+  "calculateur (rang estimé)",
+  "ressources",
+  "notes à viser",
+  "places 2026",
+  "chapitres du concours",
+  "apprendre à apprendre",
+  "simulateur de filières (Sûr / Probable)"
+ ],
+ "lessons": [
+  "« 6 outils » reel (29 Oct): average watch time 3 s of 31.5 s (TikTok and Instagram). The hook must show motion or a number in the first second, never a text-only screen. Keep videos 15-22 s.",
+  "TikTok gets about 10x Instagram's views: always include it.",
+  "10 Nov: no new video published since the 6-tools reel, so no new evidence. The first real comparison comes after Wednesday's Rank calculator reel.",
+  "12 Nov (preliminary, 14 h of data): a rolling-number hook and a 21 s length raised the watch share (9.5% → 13.5% on TikTok) but not the seconds watched (~3 s both times). Viewers decide in the first 1-2 s, before the hook plays out, so the very first frame has to grab them.",
+  "Posting through Buffer in the Wed 20:00 slot reached 548 TikTok views in 14 h: timing and posting route are not the problem; holding attention is.",
+  "14 Nov (2 videos, 2.5+ days of data each): number hook + 21 s beat text hook + 31.5 s on reach (641 vs 611 TikTok views in a fraction of the time) and watch share (15.2% vs 9.4%), but the seconds watched barely moved (3.2 s vs 3.0 s). Shorter videos help the share; the first 2 seconds are still the bottleneck. Evidence is thin: 2 videos.",
+  "Zero comments after 2 videos and 6 posts: the comment CTAs at the end of the captions are not working, probably because people leave before reading. Instagram reach and watch time are far below TikTok's (22 vs 641 views).",
+  "19 Nov: Places (static poster frame + app) fell to 1.7 s average watch on TikTok after 16 h, vs ~3.3 s for Target grades. A still first screen loses viewers; open on the payoff with motion. Question-style caption first line (Target grades) brought the first shares (2), still 0 comments.",
+  "Buffer free plan: first comments are not available (paid feature), so the pinned-comment experiment cannot be automated.",
+  "23 Nov: the first TikTok photo slideshow (MP algorithms sheet, trending sound added by Rayen) beat every video: 4.37 s average watched vs 1.8-3.2 s, 244 views in <2 days, 2 shares. Payoff-first video opening (Exam chapters) stayed at 1.81 s. Students engage more with real study documents than with site demos.",
+  "Facebook: photo carousels get almost no reach (1 impression) while video reels get ~200-260; Instagram carousel metrics are not available through Buffer.",
+  "26 Nov: the relatable-question hook (Learning methods) also stayed at 1.79 s. Hooks do not move site-demo videos (1.8-2.0 s for 5 in a row); the slideshow is at 4.25 s. Next: test a video made like a slideshow (information cards, no site UI) before dropping site demos.",
+  "30 Nov: 3 out of 3 TikTok slideshows (3.5-4.3 s watched, 150-260 views, 1-2 shares each) beat every video (1.8-2.1 s). Switched to 2 slideshows + 1 video per week. Handwritten colour notes work well; photographed book pages (fingers, book layout) and published books are avoided.",
+  "Photo carousels get almost no reach on Instagram and Facebook through Buffer (0-7); their value is on TikTok. Facebook video reels still reach ~230-250.",
+  "The container can be reset between runs (site repo and ACE-Step model wiped): setup.sh now re-clones the site; the model reinstall takes ~10 min.",
+  "12 Dec: information-card video (10/10) reached 2.47 s and 2 comments, vs 1.2-1.5 s for site demos. Videos stay as data cards from the chapters data. The routine was disabled by the system on 1 Dec (account_contained): no posts were scheduled 7-13 Dec.",
+  "17 Dec: the Buffer connector can stay broken in a long-lived session after a reconnect; on 21 Dec it loaded again in this session. Rayen wants everything in this one session: if Buffer fails, do the content, notify him to reconnect, and schedule here when he replies.",
+  "21 Dec: Instagram/Facebook photo carousels reached 0-5 people, while the physics reel reached 97 on Instagram and 219 on Facebook. Reels get distributed, carousels barely. Experiment: also post the weekend slideshows as short slideshow reels (images + original music) on Instagram/Facebook."
+ ],
+ "videos": [
+  {
+   "file": "videos/prepup-6-outils.mp4",
+   "tool": "all tools",
+   "music": {
+    "style": "house (synth_all)",
+    "key": "A minor"
+   },
+   "posted": "2026-10-29 by hand on all three channels",
+   "nom": "6 tools",
+   "match": "6 outils que chaque prépa",
+   "duree_s": 31.5,
+   "accroche": "text only",
+   "musique": "house · A minor"
+  },
+  {
+   "file": "videos/prepup-calculateur.mp4",
+   "tool": "calculateur (rang estimé)",
+   "music": {
+    "style": "pop",
+    "key": "C major"
+   },
+   "slot": "wed 2026-11-11 20:00",
+   "nom": "Rank calculator",
+   "match": "Ton rang au concours",
+   "duree_s": 21,
+   "accroche": "rolling number",
+   "musique": "pop · C major"
+  },
+  {
+   "file": "videos/prepup-ressources.mp4",
+   "tool": "ressources",
+   "music": {
+    "style": "lofi",
+    "key": "F major 7ths"
+   },
+   "slot": "sat 2026-11-14 14:00",
+   "nom": "Resources",
+   "match": "Tous tes cours et TD",
+   "duree_s": 21.5,
+   "accroche": "text only",
+   "musique": "lo-fi · F major 7ths"
+  },
+  {
+   "file": "videos/prepup-notes-a-viser.mp4",
+   "tool": "notes à viser",
+   "music": {
+    "style": "trap",
+    "key": "A minor"
+   },
+   "slot": "sun 2026-11-15 13:00",
+   "nom": "Target grades",
+   "match": "Quelle moyenne te faut-il pour ton rang visé",
+   "duree_s": 17,
+   "accroche": "rolling number",
+   "musique": "trap · A minor",
+   "experiment": "question as the caption's first line",
+   "buffer_posts": {
+    "tiktok": "6af2e55407c5e29b2eaa47c9",
+    "instagram": "6af2e5626043a21c9f5ed9f4",
+    "facebook": "6af2e5646043a21c9f5eda97"
+   }
+  },
+  {
+   "file": "videos/prepup-places-2026.mp4",
+   "tool": "places 2026",
+   "music": {
+    "style": "pop",
+    "key": "D major"
+   },
+   "slot": "wed 2026-11-18 20:00",
+   "nom": "Places 2026",
+   "match": "3 238 places en 2026",
+   "duree_s": 15.5,
+   "accroche": "real app from frame 0 + counting number",
+   "musique": "Original AI track, UK house (inspired by the viral \"Ramalama (Bang Bang)\" style), ACE-Step 1.5",
+   "experiment": "real app visible from frame 0 (no title card)",
+   "buffer_posts": {
+    "instagram": "6af588256311ec67c81c4158",
+    "facebook": "6af58828be2095778d9c9b20",
+    "tiktok": "6afa2322ff465c57dab2272d",
+    "note": "IG/FB switched to prepup-places-2026-ukhouse.mp4 on 2026-11-15"
+   },
+   "tiktok": {
+    "file": "videos/prepup-places-2026-ukhouse.mp4",
+    "caption": "3 238 places en 2026, école par école 🏫\n\n→ Filtre par filière : MP, PC, T ou BG\n→ Cherche ta spécialité : informatique, génie civil, mécanique…\n→ Le nombre de places de chaque école · prep-upp.com (lien en bio)\n\nCommente l'école que tu vises 👇\n\n#prepa #concours #classeprepa #concoursingenieur #ecoledingenieur #prepascientifique",
+    "slot_local": "2026-11-18 20:00",
+    "status": "queued in Buffer",
+    "audio": "own (original music inside the video): upload as is, do not add a TikTok sound"
+   },
+   "music_generated": {
+    "model": "ACE-Step 1.5 turbo (MIT, commercial use allowed)",
+    "caption": "Viral TikTok UK house, punchy four-on-the-floor kick, bouncy offbeat bassline, chopped female vocal hooks, bright piano stabs, crisp claps and open hats, energetic and catchy, club-ready mix",
+    "bpm": 120,
+    "key": "A minor",
+    "seed": 1234,
+    "inspired_by": "Ramalama (Bang Bang), Róisín Murphy (top US TikTok, Nov 2026): style only, no melody copied",
+    "wav": "music/places-2026-ukhouse.wav",
+    "chosen_by": "Rayen, out of UK house / Brazilian phonk / Afro house"
+   }
+  },
+  {
+   "file": "slides/fiche-algos-mp/",
+   "tool": "ressources (fiche MP)",
+   "kind": "photo slideshow (carousel)",
+   "source_document": "Algorithmes à connaître - Fiche (Mementos), Lycée Masséna (Svartz), MP 1ère année, from prep-upp.com/ressources",
+   "music": {
+    "style": "none on IG/FB carousel; TikTok: trending sound added on the PC"
+   },
+   "slot": "sat 2026-11-21 14:00",
+   "nom": "MP algorithms sheet",
+   "match": "Les algos à connaître pour le concours",
+   "duree_s": null,
+   "accroche": "cover slide: big title + chapter chips + \"Swipe →\"",
+   "musique": "trending TikTok sound (PC); none on IG/FB",
+   "experiment": "first photo carousel (summary sheet), like @concoursprepa slideshows; measure saves and shares",
+   "buffer_posts": {
+    "instagram": "6af9c75eb9a106584cb55fa7",
+    "facebook": "6af9c776e5a113497af3b6ec",
+    "tiktok": "6afa4206ff465c57dabcead3"
+   },
+   "tiktok": {
+    "type": "photos",
+    "images": [
+     "slides/fiche-algos-mp/slide-01.jpg",
+     "slides/fiche-algos-mp/slide-02.jpg",
+     "slides/fiche-algos-mp/slide-03.jpg",
+     "slides/fiche-algos-mp/slide-04.jpg",
+     "slides/fiche-algos-mp/slide-05.jpg",
+     "slides/fiche-algos-mp/slide-06.jpg",
+     "slides/fiche-algos-mp/slide-07.jpg",
+     "slides/fiche-algos-mp/slide-08.jpg"
     ],
-    "timezone": "Africa/Tunis"
+    "caption": "Les algos à connaître pour le concours, en 6 pages 💻\n\n→ Recherche, dichotomie, méthode de Newton, pivot de Gauss\n→ Intégration, Euler, tris (fusion, rapide…) avec le code Python\n→ Fiche : Lycée Masséna · d'autres fiches, cours et TD sur prep-upp.com/ressources (lien en bio)\n\nEnregistre-la pour tes révisions 📌 et commente le chapitre que tu veux en fiche 👇\n\n#prepa #classeprepa #python #informatique #concoursingenieur #prepascientifique",
+    "slot_local": "2026-11-21 14:00",
+    "mood": "chill study lofi",
+    "status": "posted by Rayen from the TikTok app on 2026-11-21 (Buffer reminder marked as published)"
+   },
+   "format": "8 images 1080x1350: cover, 6 real pages, end card",
+   "published": {
+    "instagram": "https://www.instagram.com/p/DgAS_s4kbTq/ (2026-11-21 14:05)",
+    "facebook": "https://www.facebook.com/122111577279521757/posts/122111576403521757 (2026-11-21 14:04)",
+    "tiktok": "manual, 2026-11-21"
+   }
   },
-  "rotation": [
-    "calculateur (rang estimé)",
-    "ressources",
-    "notes à viser",
-    "places 2026",
-    "chapitres du concours",
-    "apprendre à apprendre",
-    "simulateur de filières (Sûr / Probable)"
+  {
+   "file": "videos/prepup-chapitres.mp4",
+   "tool": "chapitres du concours",
+   "kind": "site demo",
+   "slot": "sun 2026-11-22 13:00",
+   "nom": "Exam chapters",
+   "match": "Quel chapitre tombe à chaque concours ?",
+   "duree_s": 15.5,
+   "accroche": "payoff first: \"10/10 sessions\" + real page with the 10/10 chapter open (all years ticked) from frame 0",
+   "musique": "Original AI dance-pop (inspired by \"Housewife\", Tate McRae), ACE-Step 1.5",
+   "music_generated": {
+    "model": "ACE-Step 1.5 turbo",
+    "caption": "Viral TikTok dance-pop, glossy and confident, punchy crisp drums with finger snaps and claps, deep sultry synth bass, catchy chopped female vocal hooks, bright plucky synth riff, sassy attitude, polished radio-ready mix",
+    "bpm": 120,
+    "key": "D minor",
+    "seed": 31,
+    "inspired_by": "Housewife, Tate McRae (top US TikTok, late Oct-Nov 2026): style only",
+    "wav": "music/chapitres-pop.wav",
+    "chosen_by": "Rayen, out of 3 seeds (31 had the clearest beat)"
+   },
+   "experiment": "start on the payoff (lesson from Places: static first screen fell to 1.7 s)",
+   "buffer_posts": {
+    "tiktok": "6aff722c43805190f08d9a13",
+    "instagram": "6aff72427020505f2dec2c71",
+    "facebook": "6aff72627020505f2dec39a2"
+   }
+  },
+  {
+   "file": "slides/genetique-bg/",
+   "tool": "ressources (résumé BG)",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sat 2026-11-28 14:00",
+   "nom": "BG genetics summary",
+   "match": "Tu galères en génétique ?",
+   "duree_s": null,
+   "accroche": "cover: \"Toute la génétique en 5 pages\" + chapter chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen; none on IG/FB",
+   "source_document": "Génétique 2 (résumé), BG 2ème année, prep-upp.com/ressources (handwritten scan, pages 1-5, lighting flattened with toolkit/fixscan.py)",
+   "experiment": "2 slideshows in one week (Sat + Sun) to confirm slideshows beat videos",
+   "buffer_posts": {
+    "instagram": "6b04058f9c207fed958d92f4",
+    "facebook": "6b04059500ec56c26ff0f508",
+    "tiktok": "6b04059d4d584ce268384004 (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder: Rayen adds the sound and posts"
+   }
+  },
+  {
+   "file": "slides/memento-sql/",
+   "tool": "ressources (mémento SQL)",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sun 2026-11-29 13:00",
+   "nom": "SQL memo",
+   "match": "Tu sais écrire une requête SQL au concours ?",
+   "duree_s": null,
+   "accroche": "cover: \"Tout SQL pour le concours\" + keyword chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen; none on IG/FB",
+   "source_document": "Mémento SQL (Michel), 2ème année PC/PT/BG, prep-upp.com/ressources (3 pages split into 6 half-page slides for readability)",
+   "experiment": "second slideshow of the week; half-page crops for dense typed documents",
+   "buffer_posts": {
+    "instagram": "6b0405aabeaafcdbe0dd510d",
+    "facebook": "6b0405b29c207fed958da284",
+    "tiktok": "6b0405b99c1a68014f62ce54 (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder: Rayen adds the sound and posts"
+   }
+  },
+  {
+   "file": "videos/prepup-apprendre.mp4",
+   "tool": "apprendre à apprendre",
+   "kind": "site demo",
+   "slot": "wed 2026-11-25 20:00",
+   "nom": "Learning methods",
+   "match": "Tu révises en relisant ton cours ? ❌",
+   "duree_s": 15.5,
+   "accroche": "relatable question hook from frame 0 while the page quiz gets answered; then the 7 methods highlighted one per beat; planner adds a chapter",
+   "musique": "Original AI Latin pop / moombahton (inspired by the worldwide Latin pop trend, e.g. \"Bonito\"), ACE-Step 1.5",
+   "music_generated": {
+    "model": "ACE-Step 1.5 turbo",
+    "caption": "Viral TikTok Latin pop, bouncy moombahton groove, bright reggaeton-style percussion and shakers, warm plucked guitar riff, punchy kick, catchy whistle-like synth hook, sunny feel-good energy, polished modern mix",
+    "bpm": 120,
+    "key": "A minor",
+    "seed": 44,
+    "inspired_by": "Latin pop trend on the worldwide TikTok chart (e.g. \"Bonito\", Thiago Navarro Music): style only",
+    "wav": "music/apprendre-latin.wav",
+    "chosen_by": "routine (clearest beat: 0.67 @0.5 s, 0.78 @1 s); Rayen can swap"
+   },
+   "experiment": "relatable mistake as the hook (question to the viewer) instead of a number",
+   "buffer_posts": {
+    "tiktok": "6b04081651038c931bac35aa",
+    "instagram": "6b04081a9c1a68014f63b8d3",
+    "facebook": "6b04081c4d584ce268393691"
+   }
+  },
+  {
+   "file": "videos/prepup-dix-sur-dix.mp4",
+   "tool": "chapitres du concours (data cards)",
+   "kind": "information-card video (no site UI)",
+   "slot": "wed 2026-12-02 20:00",
+   "nom": "10/10 chapters",
+   "match": "Ces chapitres sont tombés à CHAQUE concours depuis 2017. Tu les maîtrises ?",
+   "duree_s": 15.5,
+   "accroche": "big \"10/10 · Tombés à chaque concours\" + MP card with all 10 years lit on frame 0; one filière card per 3 s, year chips light up on 16th notes",
+   "musique": "Original AI Brazilian funk / montagem (inspired by the montagem trend on the worldwide chart), ACE-Step 1.5",
+   "music_generated": {
+    "model": "ACE-Step 1.5 turbo",
+    "caption": "Viral TikTok Brazilian funk montagem, hard punchy tamborzão drum groove, deep booming 808 bass, chopped vocal shouts, hypnotic synth stab hook, high energy, club-ready modern mix",
+    "bpm": 120,
+    "key": "G minor",
+    "seed": 777,
+    "inspired_by": "Brazilian funk montagem trend (e.g. \"Montagem da Chupeta\", worldwide TikTok chart, Nov 2026): style only",
+    "wav": "music/dix-sur-dix-funk.wav",
+    "chosen_by": "routine (clearest beat: 0.73 @0.5 s, 0.79 @1 s)"
+   },
+   "experiment": "video made like a slideshow: information cards instead of the site UI",
+   "data": "chapters present at 10/10 sessions in src/data/chapitres_concours_*.json",
+   "buffer_posts": {
+    "tiktok": "6b0927d5776ce21276f27422",
+    "instagram": "6b0927f7049983dcfb95be80",
+    "facebook": "6b092801658222306cec7d82"
+   }
+  },
+  {
+   "file": "slides/electromag-pc/",
+   "tool": "ressources",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sat 2026-12-05 14:00",
+   "nom": "PC electromagnetism (Maxwell)",
+   "match": "Tu connais les 4 équations de Maxwell par cœur ?",
+   "duree_s": null,
+   "accroche": "cover title + chapter chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen",
+   "source_document": "Électromagnétisme - Cours - PC (handwritten, pages 1-6), prep-upp.com/ressources",
+   "buffer_posts": {
+    "instagram": "6b0d4cd23810c4125b855795",
+    "facebook": "6b0d5207b03893a75eaa9d0f",
+    "tiktok": "6b0d521e0f6711dbb3226734 (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder: Rayen adds the sound and posts"
+   }
+  },
+  {
+   "file": "slides/diagrammes-phases-mp/",
+   "tool": "ressources",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sun 2026-12-06 13:00",
+   "nom": "MP phase diagrams",
+   "match": "Tu sais lire un diagramme de phase sans te tromper ?",
+   "duree_s": null,
+   "accroche": "cover title + chapter chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen",
+   "source_document": "Diagrammes de phase de corps purs - Résumé manuscrit - MP (pages 1, 3, 4), prep-upp.com/ressources",
+   "buffer_posts": {
+    "instagram": "6b0d56b47b482bded42d306c",
+    "facebook": "6b0d57907b482bded42df65a",
+    "tiktok": "6b0d57a39d8d27bfa803b504 (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder: Rayen adds the sound and posts"
+   }
+  },
+  {
+   "file": "videos/prepup-physique-top.mp4",
+   "tool": "chapitres du concours (data cards)",
+   "kind": "information-card video",
+   "slot": "wed 2026-12-16 20:00",
+   "nom": "Physics top chapters",
+   "match": "Quels chapitres de physique tombent le plus au concours ?",
+   "duree_s": 15.5,
+   "accroche": "\"Physique · Les chapitres qui tombent le plus\" + MP card on frame 0; year chips lit only for sessions where the chapter came up",
+   "musique": "Original AI R&B-pop (inspired by TikTok 2026 song of the year, Ariana Grande \"hate that i made you love me\"), ACE-Step 1.5",
+   "music_generated": {
+    "model": "ACE-Step 1.5 turbo",
+    "caption": "Viral TikTok R&B pop, smooth confident groove, crisp snappy drums with finger snaps, warm deep bass, lush airy synth chords, breathy vocal chops, glossy modern polished mix",
+    "bpm": 120,
+    "key": "F minor",
+    "seed": 2027,
+    "inspired_by": "TikTok 2026 year-end top song: style only",
+    "wav": "music/physique-top-rnb.wav",
+    "chosen_by": "clearest beat (0.72 @0.5 s, 0.82 @1 s)"
+   },
+   "buffer_posts": {
+    "tiktok": "6b1d4639f30f22d706c8940f",
+    "instagram": "6b1d463c669944ad5fd4f4a9",
+    "facebook": "6b1d4641669944ad5fd4f758"
+   }
+  },
+  {
+   "file": "slides/automatique-t/",
+   "tool": "ressources",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sat 2026-12-19 14:00",
+   "nom": "T automatique & conception",
+   "match": "Tu sais faire un diagramme FAST sans regarder ton cours ?",
+   "duree_s": null,
+   "accroche": "cover title + chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen",
+   "source_document": "Automatique et conception - Résumé - PC/PT (handwritten, pages 1-6), prep-upp.com/ressources",
+   "buffer_posts": {
+    "instagram": "6b1d44c5669944ad5fd41a9a",
+    "facebook": "6b1d44d1f30f22d706c7b569",
+    "tiktok": "6b1d44fcbc9ba00e3267e40a (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder"
+   }
+  },
+  {
+   "file": "slides/biochimie-bg/",
+   "tool": "ressources",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sun 2026-12-20 13:00",
+   "nom": "BG amino acids & peptides",
+   "match": "Tu connais les 20 acides aminés et leur pHi ?",
+   "duree_s": null,
+   "accroche": "cover title + chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen",
+   "source_document": "Biochimie (résumé) BG 2 (handwritten, pages 1-5 and 7), prep-upp.com/ressources",
+   "buffer_posts": {
+    "instagram": "6b1d4509e4127730e1601b50",
+    "facebook": "6b1d4510bc9ba00e3267efb5",
+    "tiktok": "6b1d45176424bceeb218ed8d (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder"
+   }
+  },
+  {
+   "file": "videos/prepup-maths-top.mp4",
+   "tool": "chapitres du concours (data cards)",
+   "kind": "information-card video",
+   "slot": "wed 2026-12-23 20:00",
+   "nom": "Maths top chapters",
+   "match": "Quels chapitres de maths tombent le plus au concours ?",
+   "duree_s": 15.5,
+   "accroche": "\"Maths · Les chapitres qui tombent le plus\" + MP card on frame 0",
+   "musique": "Original AI festive pop (December holiday trend), ACE-Step 1.5",
+   "music_generated": {
+    "model": "ACE-Step 1.5 turbo",
+    "caption": "Viral TikTok upbeat festive pop, bright sleigh bells and glockenspiel, punchy four-on-the-floor drums with claps, bouncy bass, warm synth chords, cheerful catchy hook, holiday party energy, polished modern mix",
+    "bpm": 120,
+    "key": "C major",
+    "seed": 88,
+    "inspired_by": "December holiday songs trending on TikTok: style only",
+    "wav": "music/maths-top-festive.wav",
+    "chosen_by": "clearest beat (0.77 @0.5 s, 0.88 @1 s)"
+   },
+   "buffer_posts": {
+    "tiktok": "6b23b42c048c522fefc3e3d9",
+    "instagram": "6b23b4320d84800b18c5b01f",
+    "facebook": "6b23b438f4c0163f439b2258",
+    "asset": "6b23b42035ec1f7421170e41"
+   },
+   "caption_fr": "Quels chapitres de maths tombent le plus au concours ? 📐\n\n→ MP : suites et séries de fonctions (9/10), intégration (8/10)\n→ PC et T : intégrales à paramètre (10/10), espaces euclidiens (8/10)\n→ BG : probabilités (10/10), algèbre linéaire (7/10)\n→ Tous les chapitres, épreuve par épreuve · prep-upp.com (lien en bio)\n\nEnregistre et envoie à ton binôme 📌\n\n#prepa #maths #concours #classeprepa #concoursingenieur #revisions"
+  },
+  {
+   "file": "slides/structures-algebriques-mp/",
+   "tool": "ressources",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sat 2026-12-26 14:00",
+   "nom": "MP algebraic structures",
+   "match": "Tu sais montrer que les sous-groupes de (ℤ, +) sont les aℤ ?",
+   "duree_s": null,
+   "accroche": "cover title + chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen",
+   "source_document": "Structures algébriques - Cours manuscrit (groupes, sous-groupes) - MP, pages 1, 3, 5, 9, 12, 14, prep-upp.com/ressources",
+   "buffer_posts": {
+    "instagram": "6b28eea17a0966409e09a1a0",
+    "facebook": "6b28fdb2f099cf28a81046ae",
+    "tiktok": "6b28fdbc2e8f3e01e0159446 (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder"
+   }
+  },
+  {
+   "file": "slides/numpy-matplotlib/",
+   "tool": "ressources",
+   "kind": "photo slideshow (carousel)",
+   "slot": "sun 2026-12-27 13:00",
+   "nom": "NumPy / Matplotlib memento",
+   "match": "Tu connais la différence entre M1*M2 et M1.dot(M2) en NumPy ?",
+   "duree_s": null,
+   "accroche": "cover title + chips + Swipe",
+   "musique": "TikTok: trending sound added by Rayen",
+   "source_document": "Mémento NumPy / Matplotlib - Fiche (Mementos), 1 page split into 6 crops, prep-upp.com/ressources",
+   "buffer_posts": {
+    "instagram": "6b28fdc95c1101d8b8755763",
+    "facebook": "6b28fdd3d1bdf9ff23b72743",
+    "tiktok": "6b28fde0d1bdf9ff23b72ffe (reminder)"
+   },
+   "tiktok": {
+    "type": "photos",
+    "status": "Buffer reminder"
+   }
+  }
+ ],
+ "music_used": [
+  "house / A minor (6-outils)",
+  "pop / C major (calculateur)",
+  "lofi / F major 7ths (ressources)",
+  "trap / A minor (notes-a-viser)",
+  "pop / D major (places-2026)",
+  "ACE-Step UK house (inspired by Ramalama) – places-2026",
+  "ACE-Step dance-pop (inspired by Housewife) – chapitres",
+  "ACE-Step Latin pop / moombahton – apprendre",
+  "ACE-Step Brazilian funk montagem – dix-sur-dix",
+  "ACE-Step R&B-pop – physique-top",
+  "ACE-Step festive pop – maths-top"
+ ],
+ "analytics": {
+  "how": "Before each new video: pull sent posts with metrics from Buffer, record them per video and platform, compare videos, then update 'lessons' and 'strategy'. Metrics refresh about daily: treat posts younger than 48 h as preliminary.",
+  "metrics_tracked": [
+   "views",
+   "reach",
+   "avg watch time (s) and % of video length",
+   "likes",
+   "comments",
+   "shares",
+   "saves",
+   "engagement rate"
   ],
-  "lessons": [
-    "« 6 outils » reel (29 Oct): average watch time 3 s of 31.5 s (TikTok and Instagram). The hook must show motion or a number in the first second, never a text-only screen. Keep videos 15-22 s.",
-    "TikTok gets about 10x Instagram's views: always include it.",
-    "10 Nov: no new video published since the 6-tools reel, so no new evidence. The first real comparison comes after Wednesday's Rank calculator reel.",
-    "12 Nov (preliminary, 14 h of data): a rolling-number hook and a 21 s length raised the watch share (9.5% → 13.5% on TikTok) but not the seconds watched (~3 s both times). Viewers decide in the first 1-2 s, before the hook plays out, so the very first frame has to grab them.",
-    "Posting through Buffer in the Wed 20:00 slot reached 548 TikTok views in 14 h: timing and posting route are not the problem; holding attention is.",
-    "14 Nov (2 videos, 2.5+ days of data each): number hook + 21 s beat text hook + 31.5 s on reach (641 vs 611 TikTok views in a fraction of the time) and watch share (15.2% vs 9.4%), but the seconds watched barely moved (3.2 s vs 3.0 s). Shorter videos help the share; the first 2 seconds are still the bottleneck. Evidence is thin: 2 videos.",
-    "Zero comments after 2 videos and 6 posts: the comment CTAs at the end of the captions are not working, probably because people leave before reading. Instagram reach and watch time are far below TikTok's (22 vs 641 views).",
-    "19 Nov: Places (static poster frame + app) fell to 1.7 s average watch on TikTok after 16 h, vs ~3.3 s for Target grades. A still first screen loses viewers; open on the payoff with motion. Question-style caption first line (Target grades) brought the first shares (2), still 0 comments.",
-    "Buffer free plan: first comments are not available (paid feature), so the pinned-comment experiment cannot be automated.",
-    "23 Nov: the first TikTok photo slideshow (MP algorithms sheet, trending sound added by Rayen) beat every video: 4.37 s average watched vs 1.8-3.2 s, 244 views in <2 days, 2 shares. Payoff-first video opening (Exam chapters) stayed at 1.81 s. Students engage more with real study documents than with site demos.",
-    "Facebook: photo carousels get almost no reach (1 impression) while video reels get ~200-260; Instagram carousel metrics are not available through Buffer.",
-    "26 Nov: the relatable-question hook (Learning methods) also stayed at 1.79 s. Hooks do not move site-demo videos (1.8-2.0 s for 5 in a row); the slideshow is at 4.25 s. Next: test a video made like a slideshow (information cards, no site UI) before dropping site demos.",
-    "30 Nov: 3 out of 3 TikTok slideshows (3.5-4.3 s watched, 150-260 views, 1-2 shares each) beat every video (1.8-2.1 s). Switched to 2 slideshows + 1 video per week. Handwritten colour notes work well; photographed book pages (fingers, book layout) and published books are avoided.",
-    "Photo carousels get almost no reach on Instagram and Facebook through Buffer (0-7); their value is on TikTok. Facebook video reels still reach ~230-250.",
-    "The container can be reset between runs (site repo and ACE-Step model wiped): setup.sh now re-clones the site; the model reinstall takes ~10 min.",
-    "12 Dec: information-card video (10/10) reached 2.47 s and 2 comments, vs 1.2-1.5 s for site demos. Videos stay as data cards from the chapters data. The routine was disabled by the system on 1 Dec (account_contained): no posts were scheduled 7-13 Dec.",
-    "17 Dec: the Buffer connector can stay broken in a long-lived session after a reconnect; a fresh session (create_session) loads it. If Buffer tools fail in the routine, start a fresh session to do the Buffer steps."
-  ],
-  "videos": [
-    {
-      "file": "videos/prepup-6-outils.mp4",
-      "tool": "all tools",
-      "music": {
-        "style": "house (synth_all)",
-        "key": "A minor"
-      },
-      "posted": "2026-10-29 by hand on all three channels",
-      "nom": "6 tools",
-      "match": "6 outils que chaque prépa",
-      "duree_s": 31.5,
-      "accroche": "text only",
-      "musique": "house · A minor"
+  "history": [
+   {
+    "video": "videos/prepup-6-outils.mp4",
+    "posted": "2026-10-29",
+    "length_s": 31.5,
+    "hook": "text-only (« 6 outils… »)",
+    "music": "house / A minor",
+    "measured": "2026-11-14",
+    "tiktok": {
+     "views": 611,
+     "reach": 543,
+     "likes": 12,
+     "comments": 0,
+     "shares": 2,
+     "avg_watch_s": 2.96,
+     "eng_rate": 2.29,
+     "avg_watch_pct": 9.4
     },
-    {
-      "file": "videos/prepup-calculateur.mp4",
-      "tool": "calculateur (rang estimé)",
-      "music": {
-        "style": "pop",
-        "key": "C major"
-      },
-      "slot": "wed 2026-11-11 20:00",
-      "nom": "Rank calculator",
-      "match": "Ton rang au concours",
-      "duree_s": 21,
-      "accroche": "rolling number",
-      "musique": "pop · C major"
+    "instagram": {
+     "views": 57,
+     "reach": 51,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "avg_watch_s": 3.81,
+     "eng_rate": 0,
+     "avg_watch_pct": 12.1
     },
-    {
-      "file": "videos/prepup-ressources.mp4",
-      "tool": "ressources",
-      "music": {
-        "style": "lofi",
-        "key": "F major 7ths"
-      },
-      "slot": "sat 2026-11-14 14:00",
-      "nom": "Resources",
-      "match": "Tous tes cours et TD",
-      "duree_s": 21.5,
-      "accroche": "text only",
-      "musique": "lo-fi · F major 7ths"
+    "facebook": {
+     "impressions": 248,
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0,
+     "clicks": 2,
+     "eng_rate": 0.81,
+     "reach": 228
     },
-    {
-      "file": "videos/prepup-notes-a-viser.mp4",
-      "tool": "notes à viser",
-      "music": {
-        "style": "trap",
-        "key": "A minor"
-      },
-      "slot": "sun 2026-11-15 13:00",
-      "nom": "Target grades",
-      "match": "Quelle moyenne te faut-il pour ton rang visé",
-      "duree_s": 17,
-      "accroche": "rolling number",
-      "musique": "trap · A minor",
-      "experiment": "question as the caption's first line",
-      "buffer_posts": {
-        "tiktok": "6af2e55407c5e29b2eaa47c9",
-        "instagram": "6af2e5626043a21c9f5ed9f4",
-        "facebook": "6af2e5646043a21c9f5eda97"
-      }
+    "verdict": "Stable since 9 Nov (TikTok 598 → 600 views): the reel has stopped spreading. Viewers still leave at ~3 s (9.5% of 31.5 s on TikTok, 12.1% on Instagram). Still the only published video, so there is nothing to compare yet."
+   },
+   {
+    "video": "videos/prepup-calculateur.mp4",
+    "tool": "calculateur (rang estimé)",
+    "posted": "2026-11-11 20:04 (Wed slot)",
+    "length_s": 21,
+    "hook": "rolling number",
+    "music": "pop · C major",
+    "caption_first_line": "Ton rang au concours… avant le concours 👀",
+    "measured": "2026-11-14 (about 62 h after posting)",
+    "tiktok": {
+     "views": 641,
+     "likes": 11,
+     "comments": 0,
+     "shares": 0,
+     "avg_watch_s": 3.2,
+     "avg_watch_pct": 15.2,
+     "eng_rate": 1.72,
+     "reach": 372
     },
-    {
-      "file": "videos/prepup-places-2026.mp4",
-      "tool": "places 2026",
-      "music": {
-        "style": "pop",
-        "key": "D major"
-      },
-      "slot": "wed 2026-11-18 20:00",
-      "nom": "Places 2026",
-      "match": "3 238 places en 2026",
-      "duree_s": 15.5,
-      "accroche": "real app from frame 0 + counting number",
-      "musique": "Original AI track, UK house (inspired by the viral \"Ramalama (Bang Bang)\" style), ACE-Step 1.5",
-      "experiment": "real app visible from frame 0 (no title card)",
-      "buffer_posts": {
-        "instagram": "6af588256311ec67c81c4158",
-        "facebook": "6af58828be2095778d9c9b20",
-        "tiktok": "6afa2322ff465c57dab2272d",
-        "note": "IG/FB switched to prepup-places-2026-ukhouse.mp4 on 2026-11-15"
-      },
-      "tiktok": {
-        "file": "videos/prepup-places-2026-ukhouse.mp4",
-        "caption": "3 238 places en 2026, école par école 🏫\n\n→ Filtre par filière : MP, PC, T ou BG\n→ Cherche ta spécialité : informatique, génie civil, mécanique…\n→ Le nombre de places de chaque école · prep-upp.com (lien en bio)\n\nCommente l'école que tu vises 👇\n\n#prepa #concours #classeprepa #concoursingenieur #ecoledingenieur #prepascientifique",
-        "slot_local": "2026-11-18 20:00",
-        "status": "queued in Buffer",
-        "audio": "own (original music inside the video): upload as is, do not add a TikTok sound"
-      },
-      "music_generated": {
-        "model": "ACE-Step 1.5 turbo (MIT, commercial use allowed)",
-        "caption": "Viral TikTok UK house, punchy four-on-the-floor kick, bouncy offbeat bassline, chopped female vocal hooks, bright piano stabs, crisp claps and open hats, energetic and catchy, club-ready mix",
-        "bpm": 120,
-        "key": "A minor",
-        "seed": 1234,
-        "inspired_by": "Ramalama (Bang Bang), Róisín Murphy (top US TikTok, Nov 2026): style only, no melody copied",
-        "wav": "music/places-2026-ukhouse.wav",
-        "chosen_by": "Rayen, out of UK house / Brazilian phonk / Afro house"
-      }
+    "instagram": {
+     "views": 22,
+     "reach": 18,
+     "likes": 0,
+     "comments": 0,
+     "saves": 0,
+     "avg_watch_s": 1.44,
+     "avg_watch_pct": 6.9,
+     "eng_rate": 0
     },
-    {
-      "file": "slides/fiche-algos-mp/",
-      "tool": "ressources (fiche MP)",
-      "kind": "photo slideshow (carousel)",
-      "source_document": "Algorithmes à connaître - Fiche (Mementos), Lycée Masséna (Svartz), MP 1ère année, from prep-upp.com/ressources",
-      "music": {
-        "style": "none on IG/FB carousel; TikTok: trending sound added on the PC"
-      },
-      "slot": "sat 2026-11-21 14:00",
-      "nom": "MP algorithms sheet",
-      "match": "Les algos à connaître pour le concours",
-      "duree_s": null,
-      "accroche": "cover slide: big title + chapter chips + \"Swipe →\"",
-      "musique": "trending TikTok sound (PC); none on IG/FB",
-      "experiment": "first photo carousel (summary sheet), like @concoursprepa slideshows; measure saves and shares",
-      "buffer_posts": {
-        "instagram": "6af9c75eb9a106584cb55fa7",
-        "facebook": "6af9c776e5a113497af3b6ec",
-        "tiktok": "6afa4206ff465c57dabcead3"
-      },
-      "tiktok": {
-        "type": "photos",
-        "images": [
-          "slides/fiche-algos-mp/slide-01.jpg",
-          "slides/fiche-algos-mp/slide-02.jpg",
-          "slides/fiche-algos-mp/slide-03.jpg",
-          "slides/fiche-algos-mp/slide-04.jpg",
-          "slides/fiche-algos-mp/slide-05.jpg",
-          "slides/fiche-algos-mp/slide-06.jpg",
-          "slides/fiche-algos-mp/slide-07.jpg",
-          "slides/fiche-algos-mp/slide-08.jpg"
-        ],
-        "caption": "Les algos à connaître pour le concours, en 6 pages 💻\n\n→ Recherche, dichotomie, méthode de Newton, pivot de Gauss\n→ Intégration, Euler, tris (fusion, rapide…) avec le code Python\n→ Fiche : Lycée Masséna · d'autres fiches, cours et TD sur prep-upp.com/ressources (lien en bio)\n\nEnregistre-la pour tes révisions 📌 et commente le chapitre que tu veux en fiche 👇\n\n#prepa #classeprepa #python #informatique #concoursingenieur #prepascientifique",
-        "slot_local": "2026-11-21 14:00",
-        "mood": "chill study lofi",
-        "status": "posted by Rayen from the TikTok app on 2026-11-21 (Buffer reminder marked as published)"
-      },
-      "format": "8 images 1080x1350: cover, 6 real pages, end card",
-      "published": {
-        "instagram": "https://www.instagram.com/p/DgAS_s4kbTq/ (2026-11-21 14:05)",
-        "facebook": "https://www.facebook.com/122111577279521757/posts/122111576403521757 (2026-11-21 14:04)",
-        "tiktok": "manual, 2026-11-21"
-      }
+    "facebook": {
+     "impressions": 223,
+     "reach": 208,
+     "reactions": 0,
+     "comments": 0,
+     "clicks": 1,
+     "eng_rate": 0.45
     },
-    {
-      "file": "videos/prepup-chapitres.mp4",
-      "tool": "chapitres du concours",
-      "kind": "site demo",
-      "slot": "sun 2026-11-22 13:00",
-      "nom": "Exam chapters",
-      "match": "Quel chapitre tombe à chaque concours ?",
-      "duree_s": 15.5,
-      "accroche": "payoff first: \"10/10 sessions\" + real page with the 10/10 chapter open (all years ticked) from frame 0",
-      "musique": "Original AI dance-pop (inspired by \"Housewife\", Tate McRae), ACE-Step 1.5",
-      "music_generated": {
-        "model": "ACE-Step 1.5 turbo",
-        "caption": "Viral TikTok dance-pop, glossy and confident, punchy crisp drums with finger snaps and claps, deep sultry synth bass, catchy chopped female vocal hooks, bright plucky synth riff, sassy attitude, polished radio-ready mix",
-        "bpm": 120,
-        "key": "D minor",
-        "seed": 31,
-        "inspired_by": "Housewife, Tate McRae (top US TikTok, late Oct-Nov 2026): style only",
-        "wav": "music/chapitres-pop.wav",
-        "chosen_by": "Rayen, out of 3 seeds (31 had the clearest beat)"
-      },
-      "experiment": "start on the payoff (lesson from Places: static first screen fell to 1.7 s)",
-      "buffer_posts": {
-        "tiktok": "6aff722c43805190f08d9a13",
-        "instagram": "6aff72427020505f2dec2c71",
-        "facebook": "6aff72627020505f2dec39a2"
-      }
+    "verdict": "After 2.5 days it has passed the 6-tools reel's 16-day TikTok total (641 vs 611 views). Watch share 15.2% vs 9.4% (+5.8 pts), but seconds watched only 3.2 vs 2.96 (+0.24 s): the shorter length explains most of the gain; viewers still leave around 3 s. Instagram is weak (22 views, 1.4 s watched); Facebook is steady (~220 impressions). Still zero comments on both videos."
+   },
+   {
+    "measured": "2026-11-19",
+    "notes-a-viser": {
+     "tiktok": {
+      "views": 208,
+      "avg_watch_s": 3.27,
+      "likes": 7,
+      "shares": 2,
+      "comments": 0
+     },
+     "instagram": {
+      "views": 63,
+      "avg_watch_s": 2.8,
+      "saves": 1
+     },
+     "facebook": {
+      "reach": 259
+     }
     },
-    {
-      "file": "slides/genetique-bg/",
-      "tool": "ressources (résumé BG)",
-      "kind": "photo slideshow (carousel)",
-      "slot": "sat 2026-11-28 14:00",
-      "nom": "BG genetics summary",
-      "match": "Tu galères en génétique ?",
-      "duree_s": null,
-      "accroche": "cover: \"Toute la génétique en 5 pages\" + chapter chips + Swipe",
-      "musique": "TikTok: trending sound added by Rayen; none on IG/FB",
-      "source_document": "Génétique 2 (résumé), BG 2ème année, prep-upp.com/ressources (handwritten scan, pages 1-5, lighting flattened with toolkit/fixscan.py)",
-      "experiment": "2 slideshows in one week (Sat + Sun) to confirm slideshows beat videos",
-      "buffer_posts": {
-        "instagram": "6b04058f9c207fed958d92f4",
-        "facebook": "6b04059500ec56c26ff0f508",
-        "tiktok": "6b04059d4d584ce268384004 (reminder)"
-      },
-      "tiktok": {
-        "type": "photos",
-        "status": "Buffer reminder: Rayen adds the sound and posts"
-      }
+    "places-2026 (16 h of data)": {
+     "tiktok": {
+      "views": 141,
+      "avg_watch_s": 1.67,
+      "likes": 8,
+      "comments": 0
+     },
+     "instagram": {
+      "views": 17,
+      "avg_watch_s": 1.01
+     }
     },
-    {
-      "file": "slides/memento-sql/",
-      "tool": "ressources (mémento SQL)",
-      "kind": "photo slideshow (carousel)",
-      "slot": "sun 2026-11-29 13:00",
-      "nom": "SQL memo",
-      "match": "Tu sais écrire une requête SQL au concours ?",
-      "duree_s": null,
-      "accroche": "cover: \"Tout SQL pour le concours\" + keyword chips + Swipe",
-      "musique": "TikTok: trending sound added by Rayen; none on IG/FB",
-      "source_document": "Mémento SQL (Michel), 2ème année PC/PT/BG, prep-upp.com/ressources (3 pages split into 6 half-page slides for readability)",
-      "experiment": "second slideshow of the week; half-page crops for dense typed documents",
-      "buffer_posts": {
-        "instagram": "6b0405aabeaafcdbe0dd510d",
-        "facebook": "6b0405b29c207fed958da284",
-        "tiktok": "6b0405b99c1a68014f62ce54 (reminder)"
-      },
-      "tiktok": {
-        "type": "photos",
-        "status": "Buffer reminder: Rayen adds the sound and posts"
-      }
+    "verdict": "Target grades (question as caption first line, 17 s) held 3.3 s and got the first 2 shares. Places (static number poster + app from frame 0) fell to 1.7 s after 16 h: a still first screen loses people. Next: open on the payoff already in motion."
+   },
+   {
+    "measured": "2026-11-23 (routine)",
+    "fiche-algos-mp slideshow (TikTok, posted by Rayen with a trending sound, ~44 h)": {
+     "tiktok": {
+      "views": 244,
+      "avg_watch_s": 4.37,
+      "likes": 9,
+      "shares": 2,
+      "comments": 0
+     },
+     "instagram": "carousel metrics not reported by Buffer (0)",
+     "facebook": {
+      "impressions": 1
+     }
     },
-    {
-      "file": "videos/prepup-apprendre.mp4",
-      "tool": "apprendre à apprendre",
-      "kind": "site demo",
-      "slot": "wed 2026-11-25 20:00",
-      "nom": "Learning methods",
-      "match": "Tu révises en relisant ton cours ? ❌",
-      "duree_s": 15.5,
-      "accroche": "relatable question hook from frame 0 while the page quiz gets answered; then the 7 methods highlighted one per beat; planner adds a chapter",
-      "musique": "Original AI Latin pop / moombahton (inspired by the worldwide Latin pop trend, e.g. \"Bonito\"), ACE-Step 1.5",
-      "music_generated": {
-        "model": "ACE-Step 1.5 turbo",
-        "caption": "Viral TikTok Latin pop, bouncy moombahton groove, bright reggaeton-style percussion and shakers, warm plucked guitar riff, punchy kick, catchy whistle-like synth hook, sunny feel-good energy, polished modern mix",
-        "bpm": 120,
-        "key": "A minor",
-        "seed": 44,
-        "inspired_by": "Latin pop trend on the worldwide TikTok chart (e.g. \"Bonito\", Thiago Navarro Music): style only",
-        "wav": "music/apprendre-latin.wav",
-        "chosen_by": "routine (clearest beat: 0.67 @0.5 s, 0.78 @1 s); Rayen can swap"
-      },
-      "experiment": "relatable mistake as the hook (question to the viewer) instead of a number",
-      "buffer_posts": {
-        "tiktok": "6b04081651038c931bac35aa",
-        "instagram": "6b04081a9c1a68014f63b8d3",
-        "facebook": "6b04081c4d584ce268393691"
-      }
+    "chapitres video (~21 h)": {
+     "tiktok": {
+      "views": 120,
+      "avg_watch_s": 1.81,
+      "likes": 3
+     },
+     "instagram": {
+      "views": 18,
+      "avg_watch_s": 2.41
+     },
+     "facebook": {
+      "reach": 200
+     }
     },
-    {
-      "file": "videos/prepup-dix-sur-dix.mp4",
-      "tool": "chapitres du concours (data cards)",
-      "kind": "information-card video (no site UI)",
-      "slot": "wed 2026-12-02 20:00",
-      "nom": "10/10 chapters",
-      "match": "Ces chapitres sont tombés à CHAQUE concours depuis 2017. Tu les maîtrises ?",
-      "duree_s": 15.5,
-      "accroche": "big \"10/10 · Tombés à chaque concours\" + MP card with all 10 years lit on frame 0; one filière card per 3 s, year chips light up on 16th notes",
-      "musique": "Original AI Brazilian funk / montagem (inspired by the montagem trend on the worldwide chart), ACE-Step 1.5",
-      "music_generated": {
-        "model": "ACE-Step 1.5 turbo",
-        "caption": "Viral TikTok Brazilian funk montagem, hard punchy tamborzão drum groove, deep booming 808 bass, chopped vocal shouts, hypnotic synth stab hook, high energy, club-ready modern mix",
-        "bpm": 120,
-        "key": "G minor",
-        "seed": 777,
-        "inspired_by": "Brazilian funk montagem trend (e.g. \"Montagem da Chupeta\", worldwide TikTok chart, Nov 2026): style only",
-        "wav": "music/dix-sur-dix-funk.wav",
-        "chosen_by": "routine (clearest beat: 0.73 @0.5 s, 0.79 @1 s)"
-      },
-      "experiment": "video made like a slideshow: information cards instead of the site UI",
-      "data": "chapters present at 10/10 sessions in src/data/chapitres_concours_*.json",
-      "buffer_posts": {
-        "tiktok": "6b0927d5776ce21276f27422",
-        "instagram": "6b0927f7049983dcfb95be80",
-        "facebook": "6b092801658222306cec7d82"
-      }
+    "places-2026 video (5 days)": {
+     "tiktok": {
+      "views": 191,
+      "avg_watch_s": 2.01,
+      "likes": 10,
+      "shares": 1
+     }
     },
-    {
-      "file": "slides/electromag-pc/",
-      "tool": "ressources",
-      "kind": "photo slideshow (carousel)",
-      "slot": "sat 2026-12-05 14:00",
-      "nom": "PC electromagnetism (Maxwell)",
-      "match": "Tu connais les 4 équations de Maxwell par cœur ?",
-      "duree_s": null,
-      "accroche": "cover title + chapter chips + Swipe",
-      "musique": "TikTok: trending sound added by Rayen",
-      "source_document": "Électromagnétisme - Cours - PC (handwritten, pages 1-6), prep-upp.com/ressources",
-      "buffer_posts": {
-        "instagram": "6b0d4cd23810c4125b855795",
-        "facebook": "6b0d5207b03893a75eaa9d0f",
-        "tiktok": "6b0d521e0f6711dbb3226734 (reminder)"
-      },
-      "tiktok": {
-        "type": "photos",
-        "status": "Buffer reminder: Rayen adds the sound and posts"
-      }
+    "notes-a-viser (8 days)": {
+     "tiktok": {
+      "views": 219,
+      "avg_watch_s": 3.22,
+      "shares": 2
+     }
     },
-    {
-      "file": "slides/diagrammes-phases-mp/",
-      "tool": "ressources",
-      "kind": "photo slideshow (carousel)",
-      "slot": "sun 2026-12-06 13:00",
-      "nom": "MP phase diagrams",
-      "match": "Tu sais lire un diagramme de phase sans te tromper ?",
-      "duree_s": null,
-      "accroche": "cover title + chapter chips + Swipe",
-      "musique": "TikTok: trending sound added by Rayen",
-      "source_document": "Diagrammes de phase de corps purs - Résumé manuscrit - MP (pages 1, 3, 4), prep-upp.com/ressources",
-      "buffer_posts": {
-        "instagram": "6b0d56b47b482bded42d306c",
-        "facebook": "6b0d57907b482bded42df65a",
-        "tiktok": "6b0d57a39d8d27bfa803b504 (reminder)"
-      },
-      "tiktok": {
-        "type": "photos",
-        "status": "Buffer reminder: Rayen adds the sound and posts"
-      }
+    "ressources (9 days)": {
+     "tiktok": {
+      "views": 211,
+      "avg_watch_s": 2.49,
+      "comments": 1
+     }
     },
-    {
-      "file": "videos/prepup-physique-top.mp4",
-      "tool": "chapitres du concours (data cards)",
-      "kind": "information-card video",
-      "slot": "wed 2026-12-16 20:00",
-      "nom": "Physics top chapters",
-      "match": "Quels chapitres de physique tombent le plus au concours ?",
-      "duree_s": 15.5,
-      "accroche": "\"Physique · Les chapitres qui tombent le plus\" + MP card on frame 0; year chips lit only for sessions where the chapter came up",
-      "musique": "Original AI R&B-pop (inspired by TikTok 2026 song of the year, Ariana Grande \"hate that i made you love me\"), ACE-Step 1.5",
-      "music_generated": {
-        "model": "ACE-Step 1.5 turbo",
-        "caption": "Viral TikTok R&B pop, smooth confident groove, crisp snappy drums with finger snaps, warm deep bass, lush airy synth chords, breathy vocal chops, glossy modern polished mix",
-        "bpm": 120,
-        "key": "F minor",
-        "seed": 2027,
-        "inspired_by": "TikTok 2026 year-end top song: style only",
-        "wav": "music/physique-top-rnb.wav",
-        "chosen_by": "clearest beat (0.72 @0.5 s, 0.82 @1 s)"
-      },
-      "buffer_posts": {
-        "tiktok": "6b1d4639f30f22d706c8940f",
-        "instagram": "6b1d463c669944ad5fd4f4a9",
-        "facebook": "6b1d4641669944ad5fd4f758"
-      }
+    "verdict": "The TikTok photo slideshow is the best post so far: 4.37 s average watched (videos 1.8-3.2 s), 244 views in under 2 days, 2 shares. Payoff-first video (Exam chapters) did not fix the 2 s drop (1.81 s). Instagram carousel metrics are not reported by Buffer; Facebook slideshow got almost no reach (1 impression) while Facebook video reels reach ~200-260."
+   },
+   {
+    "measured": "2026-11-26 (routine)",
+    "apprendre video (Wed 25, ~14 h)": {
+     "tiktok": {
+      "views": 137,
+      "avg_watch_s": 1.79,
+      "likes": 7,
+      "shares": 0
+     },
+     "instagram": "no metrics yet",
+     "facebook": "no metrics yet"
     },
-    {
-      "file": "slides/automatique-t/",
-      "tool": "ressources",
-      "kind": "photo slideshow (carousel)",
-      "slot": "sat 2026-12-19 14:00",
-      "nom": "T automatique & conception",
-      "match": "Tu sais faire un diagramme FAST sans regarder ton cours ?",
-      "duree_s": null,
-      "accroche": "cover title + chips + Swipe",
-      "musique": "TikTok: trending sound added by Rayen",
-      "source_document": "Automatique et conception - Résumé - PC/PT (handwritten, pages 1-6), prep-upp.com/ressources",
-      "buffer_posts": {
-        "instagram": "6b1d44c5669944ad5fd41a9a",
-        "facebook": "6b1d44d1f30f22d706c7b569",
-        "tiktok": "6b1d44fcbc9ba00e3267e40a (reminder)"
-      },
-      "tiktok": {
-        "type": "photos",
-        "status": "Buffer reminder"
-      }
+    "fiche-algos-mp slideshow (TikTok, 5 days)": {
+     "tiktok": {
+      "views": 253,
+      "avg_watch_s": 4.25,
+      "likes": 9,
+      "shares": 2,
+      "reach": 249
+     }
     },
-    {
-      "file": "slides/biochimie-bg/",
-      "tool": "ressources",
-      "kind": "photo slideshow (carousel)",
-      "slot": "sun 2026-12-20 13:00",
-      "nom": "BG amino acids & peptides",
-      "match": "Tu connais les 20 acides aminés et leur pHi ?",
-      "duree_s": null,
-      "accroche": "cover title + chips + Swipe",
-      "musique": "TikTok: trending sound added by Rayen",
-      "source_document": "Biochimie (résumé) BG 2 (handwritten, pages 1-5 and 7), prep-upp.com/ressources",
-      "buffer_posts": {
-        "instagram": "6b1d4509e4127730e1601b50",
-        "facebook": "6b1d4510bc9ba00e3267efb5",
-        "tiktok": "6b1d45176424bceeb218ed8d (reminder)"
-      },
-      "tiktok": {
-        "type": "photos",
-        "status": "Buffer reminder"
-      }
+    "chapitres video (4 days)": {
+     "tiktok": {
+      "views": 130,
+      "avg_watch_s": 1.82,
+      "likes": 4
+     },
+     "instagram": {
+      "views": 48,
+      "avg_watch_s": 2.15,
+      "reach": 36
+     },
+     "facebook": {
+      "reach": 222
+     }
     },
-    {
-      "file": "videos/prepup-maths-top.mp4",
-      "tool": "chapitres du concours (data cards)",
-      "kind": "information-card video",
-      "slot": "wed 2026-12-23 20:00",
-      "nom": "Maths top chapters",
-      "match": "Quels chapitres de maths tombent le plus au concours ?",
-      "duree_s": 15.5,
-      "accroche": "\"Maths · Les chapitres qui tombent le plus\" + MP card on frame 0",
-      "musique": "Original AI festive pop (December holiday trend), ACE-Step 1.5",
-      "music_generated": {
-        "model": "ACE-Step 1.5 turbo",
-        "caption": "Viral TikTok upbeat festive pop, bright sleigh bells and glockenspiel, punchy four-on-the-floor drums with claps, bouncy bass, warm synth chords, cheerful catchy hook, holiday party energy, polished modern mix",
-        "bpm": 120,
-        "key": "C major",
-        "seed": 88,
-        "inspired_by": "December holiday songs trending on TikTok: style only",
-        "wav": "music/maths-top-festive.wav",
-        "chosen_by": "clearest beat (0.77 @0.5 s, 0.88 @1 s)"
-      },
-      "buffer_posts": {
-        "tiktok": "6b23b42c048c522fefc3e3d9",
-        "instagram": "6b23b4320d84800b18c5b01f",
-        "facebook": "6b23b438f4c0163f439b2258",
-        "asset": "6b23b42035ec1f7421170e41"
-      },
-      "caption_fr": "Quels chapitres de maths tombent le plus au concours ? 📐\n\n→ MP : suites et séries de fonctions (9/10), intégration (8/10)\n→ PC et T : intégrales à paramètre (10/10), espaces euclidiens (8/10)\n→ BG : probabilités (10/10), algèbre linéaire (7/10)\n→ Tous les chapitres, épreuve par épreuve · prep-upp.com (lien en bio)\n\nEnregistre et envoie à ton binôme 📌\n\n#prepa #maths #concours #classeprepa #concoursingenieur #revisions"
-    }
-  ],
-  "music_used": [
-    "house / A minor (6-outils)",
-    "pop / C major (calculateur)",
-    "lofi / F major 7ths (ressources)",
-    "trap / A minor (notes-a-viser)",
-    "pop / D major (places-2026)",
-    "ACE-Step UK house (inspired by Ramalama) – places-2026",
-    "ACE-Step dance-pop (inspired by Housewife) – chapitres",
-    "ACE-Step Latin pop / moombahton – apprendre",
-    "ACE-Step Brazilian funk montagem – dix-sur-dix",
-    "ACE-Step R&B-pop – physique-top",
-    "ACE-Step festive pop – maths-top"
-  ],
-  "analytics": {
-    "how": "Before each new video: pull sent posts with metrics from Buffer, record them per video and platform, compare videos, then update 'lessons' and 'strategy'. Metrics refresh about daily: treat posts younger than 48 h as preliminary.",
-    "metrics_tracked": [
-      "views",
-      "reach",
-      "avg watch time (s) and % of video length",
-      "likes",
-      "comments",
-      "shares",
-      "saves",
-      "engagement rate"
-    ],
-    "history": [
-      {
-        "video": "videos/prepup-6-outils.mp4",
-        "posted": "2026-10-29",
-        "length_s": 31.5,
-        "hook": "text-only (« 6 outils… »)",
-        "music": "house / A minor",
-        "measured": "2026-11-14",
-        "tiktok": {
-          "views": 611,
-          "reach": 543,
-          "likes": 12,
-          "comments": 0,
-          "shares": 2,
-          "avg_watch_s": 2.96,
-          "eng_rate": 2.29,
-          "avg_watch_pct": 9.4
-        },
-        "instagram": {
-          "views": 57,
-          "reach": 51,
-          "likes": 0,
-          "comments": 0,
-          "shares": 0,
-          "saves": 0,
-          "avg_watch_s": 3.81,
-          "eng_rate": 0,
-          "avg_watch_pct": 12.1
-        },
-        "facebook": {
-          "impressions": 248,
-          "reactions": 0,
-          "comments": 0,
-          "shares": 0,
-          "clicks": 2,
-          "eng_rate": 0.81,
-          "reach": 228
-        },
-        "verdict": "Stable since 9 Nov (TikTok 598 → 600 views): the reel has stopped spreading. Viewers still leave at ~3 s (9.5% of 31.5 s on TikTok, 12.1% on Instagram). Still the only published video, so there is nothing to compare yet."
-      },
-      {
-        "video": "videos/prepup-calculateur.mp4",
-        "tool": "calculateur (rang estimé)",
-        "posted": "2026-11-11 20:04 (Wed slot)",
-        "length_s": 21,
-        "hook": "rolling number",
-        "music": "pop · C major",
-        "caption_first_line": "Ton rang au concours… avant le concours 👀",
-        "measured": "2026-11-14 (about 62 h after posting)",
-        "tiktok": {
-          "views": 641,
-          "likes": 11,
-          "comments": 0,
-          "shares": 0,
-          "avg_watch_s": 3.2,
-          "avg_watch_pct": 15.2,
-          "eng_rate": 1.72,
-          "reach": 372
-        },
-        "instagram": {
-          "views": 22,
-          "reach": 18,
-          "likes": 0,
-          "comments": 0,
-          "saves": 0,
-          "avg_watch_s": 1.44,
-          "avg_watch_pct": 6.9,
-          "eng_rate": 0
-        },
-        "facebook": {
-          "impressions": 223,
-          "reach": 208,
-          "reactions": 0,
-          "comments": 0,
-          "clicks": 1,
-          "eng_rate": 0.45
-        },
-        "verdict": "After 2.5 days it has passed the 6-tools reel's 16-day TikTok total (641 vs 611 views). Watch share 15.2% vs 9.4% (+5.8 pts), but seconds watched only 3.2 vs 2.96 (+0.24 s): the shorter length explains most of the gain; viewers still leave around 3 s. Instagram is weak (22 views, 1.4 s watched); Facebook is steady (~220 impressions). Still zero comments on both videos."
-      },
-      {
-        "measured": "2026-11-19",
-        "notes-a-viser": {
-          "tiktok": {
-            "views": 208,
-            "avg_watch_s": 3.27,
-            "likes": 7,
-            "shares": 2,
-            "comments": 0
-          },
-          "instagram": {
-            "views": 63,
-            "avg_watch_s": 2.8,
-            "saves": 1
-          },
-          "facebook": {
-            "reach": 259
-          }
-        },
-        "places-2026 (16 h of data)": {
-          "tiktok": {
-            "views": 141,
-            "avg_watch_s": 1.67,
-            "likes": 8,
-            "comments": 0
-          },
-          "instagram": {
-            "views": 17,
-            "avg_watch_s": 1.01
-          }
-        },
-        "verdict": "Target grades (question as caption first line, 17 s) held 3.3 s and got the first 2 shares. Places (static number poster + app from frame 0) fell to 1.7 s after 16 h: a still first screen loses people. Next: open on the payoff already in motion."
-      },
-      {
-        "measured": "2026-11-23 (routine)",
-        "fiche-algos-mp slideshow (TikTok, posted by Rayen with a trending sound, ~44 h)": {
-          "tiktok": {
-            "views": 244,
-            "avg_watch_s": 4.37,
-            "likes": 9,
-            "shares": 2,
-            "comments": 0
-          },
-          "instagram": "carousel metrics not reported by Buffer (0)",
-          "facebook": {
-            "impressions": 1
-          }
-        },
-        "chapitres video (~21 h)": {
-          "tiktok": {
-            "views": 120,
-            "avg_watch_s": 1.81,
-            "likes": 3
-          },
-          "instagram": {
-            "views": 18,
-            "avg_watch_s": 2.41
-          },
-          "facebook": {
-            "reach": 200
-          }
-        },
-        "places-2026 video (5 days)": {
-          "tiktok": {
-            "views": 191,
-            "avg_watch_s": 2.01,
-            "likes": 10,
-            "shares": 1
-          }
-        },
-        "notes-a-viser (8 days)": {
-          "tiktok": {
-            "views": 219,
-            "avg_watch_s": 3.22,
-            "shares": 2
-          }
-        },
-        "ressources (9 days)": {
-          "tiktok": {
-            "views": 211,
-            "avg_watch_s": 2.49,
-            "comments": 1
-          }
-        },
-        "verdict": "The TikTok photo slideshow is the best post so far: 4.37 s average watched (videos 1.8-3.2 s), 244 views in under 2 days, 2 shares. Payoff-first video (Exam chapters) did not fix the 2 s drop (1.81 s). Instagram carousel metrics are not reported by Buffer; Facebook slideshow got almost no reach (1 impression) while Facebook video reels reach ~200-260."
-      },
-      {
-        "measured": "2026-11-26 (routine)",
-        "apprendre video (Wed 25, ~14 h)": {
-          "tiktok": {
-            "views": 137,
-            "avg_watch_s": 1.79,
-            "likes": 7,
-            "shares": 0
-          },
-          "instagram": "no metrics yet",
-          "facebook": "no metrics yet"
-        },
-        "fiche-algos-mp slideshow (TikTok, 5 days)": {
-          "tiktok": {
-            "views": 253,
-            "avg_watch_s": 4.25,
-            "likes": 9,
-            "shares": 2,
-            "reach": 249
-          }
-        },
-        "chapitres video (4 days)": {
-          "tiktok": {
-            "views": 130,
-            "avg_watch_s": 1.82,
-            "likes": 4
-          },
-          "instagram": {
-            "views": 48,
-            "avg_watch_s": 2.15,
-            "reach": 36
-          },
-          "facebook": {
-            "reach": 222
-          }
-        },
-        "places video (8 days)": {
-          "tiktok": {
-            "views": 194,
-            "avg_watch_s": 2.0,
-            "shares": 1
-          }
-        },
-        "verdict": "5 site-demo videos in a row sit at 1.8-2.0 s on TikTok whatever the hook (number, payoff, relatable question). The one slideshow holds 4.25 s and has the most views (253). The site-demo format itself is the problem, not the hook."
-      },
-      {
-        "measured": "2026-11-30 (routine)",
-        "slideshows TikTok (posted by Rayen with trending sounds)": {
-          "fiche-algos-mp (9 days)": {
-            "views": 260,
-            "avg_watch_s": 4.27,
-            "shares": 2
-          },
-          "genetique-bg (2 days)": {
-            "views": 224,
-            "avg_watch_s": 4.02,
-            "likes": 14,
-            "shares": 2
-          },
-          "memento-sql (1 day)": {
-            "views": 151,
-            "avg_watch_s": 3.48,
-            "shares": 1,
-            "comments": 1
-          }
-        },
-        "videos TikTok": {
-          "apprendre (5 days)": {
-            "views": 159,
-            "avg_watch_s": 2.1
-          },
-          "chapitres (8 days)": {
-            "views": 136,
-            "avg_watch_s": 1.83
-          }
-        },
-        "carousels IG/FB": "near zero: IG 0 views reported, FB 2-7 impressions per carousel; FB video reels reach ~230-250",
-        "comments": "first real comment: Facebook Exam chapters video (\"Pc\"), Rayen answered with the PC chapters; 1 TikTok comment on the SQL slideshow",
-        "verdict": "Over 2 weeks, 3/3 TikTok slideshows hold 3.5-4.3 s vs 1.8-2.1 s for every video, with more likes and shares. Rule met: switch to 2 slideshows + 1 video per week."
-      },
-      {
-        "measured": "2026-12-12 (manual run, routine disabled by the system on 1 Dec: ended_reason account_contained)",
-        "tiktok": {
-          "genetique-bg slideshow": {
-            "views": 332,
-            "avg_watch_s": 3.77,
-            "shares": 2
-          },
-          "electromag-pc slideshow": {
-            "views": 348,
-            "avg_watch_s": 3.51,
-            "comments": 1
-          },
-          "diagrammes-phases-mp slideshow": {
-            "views": 303,
-            "avg_watch_s": 3.22
-          },
-          "memento-sql slideshow": {
-            "views": 238,
-            "avg_watch_s": 4.19
-          },
-          "dix-sur-dix card video": {
-            "views": 216,
-            "avg_watch_s": 2.47,
-            "comments": 2
-          },
-          "apprendre site video": {
-            "views": 176,
-            "avg_watch_s": 1.51
-          },
-          "chapitres site video": {
-            "views": 141,
-            "avg_watch_s": 1.24
-          }
-        },
-        "verdict": "Slideshows stay ahead (3.2-4.2 s, 238-348 views). The card video (2.47 s, 2 comments) is the best video so far, ~65% above site demos: keep videos as information cards."
-      },
-      {
-        "measured": "2026-12-14 and 2026-12-17 (routine)",
-        "status": "Buffer connector unavailable (needs re-sign-in): no analytics read, nothing scheduled. Wed 23 Dec maths card video prepared and pushed, waiting to be scheduled."
-      }
-    ]
-  },
-  "strategy": {
-    "current": [
-      "Weekly mix: 2 slideshows (Sat 14:00, Sun 13:00) + 1 video (Wed 20:00), one post per day. Slideshows = real documents from prep-upp.com/ressources, TikTok posted by Rayen with a trending sound.",
-      "Videos: stop filming the site UI as the main content; test information-card videos (one saveable fact per beat, like a slideshow) starting Wed 2 Dec",
-      "First frame: the real app on screen plus a big number, with no title card (being tested on Places 2026)",
-      "Hook: motion or a number on screen in the first second (never a text-only screen)",
-      "Length: 15 to 18 s (shorter raised the watch share from 9.4% to 15.2%)",
-      "TikTok first (10x Instagram's views)",
-      "One tool per video, starting with its most visual moment"
-    ],
-    "experiments_to_try": [
-      "Real app visible from frame 0 instead of a full-screen title card: testing on Places 2026 (Wed 18 Nov); compare its seconds watched with the ~3 s baseline",
-      "Question as the caption's first line instead of a statement: testing on Target grades (Sun 15 Nov)",
-      "If people still leave at ~3 s: start the video on the payoff (the result screen) and show how to get it afterwards",
-      "Document slideshows (résumés, fiches, TD from prep-upp.com/ressources) alongside the site demos: first one is the MP algorithms sheet (Sat 21 Nov); compare saves and shares with the demos",
-      "Payoff-first opening (10/10 on Exam chapters, Sun 22 Nov): compare seconds watched with Target grades (3.3 s) and Places (1.7 s)",
-      "Second slideshow in the same week (Sun 29 Nov) to confirm the slideshow result is not a one-off",
-      "Card video \"10/10\" (Wed 2 Dec): chapters present at every session 2017-2026 per filière, no site UI; compare TikTok seconds watched with the ~1.9 s site demos and the 4.25 s slideshow"
-    ],
-    "changelog": [
-      "9 Nov 2026: switched from text hooks / 31.5 s to motion-or-number hooks / 15-22 s, after a 3 s average watch time on the « 6 outils » reel",
-      "12 Nov 2026: added a first-frame rule (real app + number from frame 0, no title card), after the rolling-number hook raised the watch share but not the ~3 s seconds watched (preliminary data)",
-      "14 Nov 2026: target length narrowed from 15-22 s to 15-18 s, after the 21 s calculator reel's watch share beat the 31.5 s reel's by 5.8 pts while the seconds watched stayed ~3 s; pinned-comment experiment reworded after zero comments on 6 posts",
-      "15 Nov 2026: stopped generated music (audience feedback: « Lsott madhabik tehki nta wlla haja wllla aala9al chouf 8onneya tanja7 »). Instagram/Facebook now use produced CC BY tracks (Sascha Ende); TikTok goes through the user's PC with a trending sound added in TikTok Studio. Added document slideshows from the site's resources.",
-      "2026-11-15: Résumés/cours/TD now go out as photo carousels (IG/FB via Buffer, TikTok photo post via the PC with a trending sound), starting with the MP algorithms sheet. Videos stay for site features.",
-      "2026-11-15: TikTok videos are now beat-synced to a chosen trending song (cuts mapped to its measured beats, PC task adds the exact sound at a given start point). Slideshows keep a free trending pick by mood.",
-      "2026-11-15: back to music inside the video, now original tracks generated with ACE-Step 1.5 in the style of that week's viral songs (no default style). Places uses a UK house track inspired by \"Ramalama (Bang Bang)\".",
-      "19 Nov 2026: payoff-first hook (Exam chapters), question as caption first line kept; pinned-comment experiment dropped (needs paid Buffer plan).",
-      "23 Nov 2026 (routine): week of 25-29 Nov = 1 video (Wed) + 2 slideshows (Sat, Sun), after the first slideshow beat every video on TikTok watch time.",
-      "26 Nov 2026 (routine): site-demo hooks exhausted (all ~1.9 s); Wed 2 Dec becomes an information-card video built from the chapters data.",
-      "30 Nov 2026 (routine): switched to 2 slideshows + 1 video per week after 2 weeks of data (slideshows ~2x the watch time of videos on TikTok)."
-    ]
-  },
-  "dashboard": {
-    "slug": "f1c7aaf8-d5a8-494b-9fd4-05c26ecf3835",
-    "url": "https://claude.ai/artifact/Wreee4uZ7pQsL9xzqxLxwN",
-    "note": "After each run: python3 toolkit/dashboard_files.py, then upload_asset videos.json and strategie.json and update datasets/videos and datasets/strategie with the new urls and updated.at."
-  },
-  "langue": "Write lessons, strategy, experiments, changelog and the dashboard fields (nom, accroche, musique) in English: they are shown as-is on the user's dashboard. Post captions stay in French for the audience.",
-  "tiktok_route": {
-    "since": "2026-11-15 (evening)",
-    "route": "Buffer, like Instagram and Facebook. Music is now inside the videos, so no TikTok in-app sound is needed. The PC scheduled task \"Prep'Up TikTok posting\" is DISABLED; do not use it.",
-    "slideshows": "TikTok photo slideshows: queue in Buffer with schedulingType \"notification\" (Buffer reminder). At the slot Rayen gets a notification, finishes the post in the TikTok phone app with a trending sound of his choice, and posts it himself. Videos (music inside) stay automatic."
-  },
-  "beat_sync": {
-    "method": "Videos for TikTok: pick a trending song (tokchart.com / charts), get its measured beat positions (AcousticBrainz low-level API, by MusicBrainz id), choose a start second where a beat falls within ~15 ms and tempo is steady, write the real beat times relative to that start into a beats JSON, render with BEATMAP=<json> node render.cjs (composition beat k at 0.5 s is shown exactly on real beat k), upload silent, and put tiktok.sound {search, artist, start_at} so the PC task adds that exact sound at that start point. Never embed the song audio. UPDATE 15 Nov: TikTok library sounds are ~1:00 clips at an unknown point in the song, so the start point cannot be set exactly. The video is tempo-matched to the measured beats; the PC task adds the official sound and stops, and Rayen drags the sound by ear so the first cut hits a beat, then clicks Schedule (tempo match keeps all later cuts on the beat).",
-    "since": "2026-11-15",
-    "status": "replaced on 2026-11-15 by music_method (music generated inside the video); kept for reference"
-  },
-  "music_method": {
-    "since": "2026-11-15",
-    "rule": "No default style. For each new video: check what is viral on TikTok that week (tokchart.com US + worldwide), pick a song whose energy fits the video, write an ACE-Step caption describing its STYLE only (genre, groove, instruments, energy; never the title, artist, lyrics or melody), generate 2-3 candidates at the video grid BPM (120) with toolkit/gen_music.py, fit with toolkit/fit_music.py, keep the one with the clearest beat, and note inspired_by in the video entry. Different style from the previous videos when possible.",
-    "why": "Rayen: music must feel like current viral songs; audience disliked the generic synth tracks; TikTok library sounds could not be synced."
-  },
-  "routine": {
-    "name": "Prep'Up content routine",
-    "id": "trig_01WSEcRtxXvd3yERtNw8H3xG",
-    "schedule": "Mon and Thu 10:12 Africa/Tunis",
-    "mode": "autonomous: analytics, plan, make and schedule videos (Wed, Sun) and slideshows (Sat), pick the music, update dashboard, one push notification",
-    "since": "2026-11-19",
-    "asked_by": "Rayen: \"make this as a routine, just do what feels right\"",
-    "status": "ACTIVE again since 2026-12-12 (Rayen re-enabled it on claude.ai). Prompt updated: Wed = information-card video, Sat + Sun = document slideshows; one post at a time with duplicate checks."
-  },
-  "slideshow_source_rule": {
-    "since": "2026-11-21",
-    "rule": "Slideshow content comes ONLY from documents listed on prep-upp.com/ressources (résumés, fiches, cours, TD, annales). Never from other sites. Always credit the document author/school on the end card and point to prep-upp.com/ressources in the caption.",
-    "asked_by": "Rayen"
-  },
-  "slideshow_docs_used": [
-    "Algorithmes à connaître - Fiche (Mementos)",
-    "Génétique 2 (résumé)",
-    "Mémento SQL - Fiche (Mementos)",
-    "Électromagnétisme - Cours - PC",
-    "Diagrammes de phase de corps purs - Résumé manuscrit - MP",
-    "Automatique et conception - Résumé",
-    "Biochimie (résumé)"
-  ],
-  "slideshow_tools": "toolkit/make_slides.py <spec.json> (specs in toolkit/slide-specs/) + node shoot-slides.cjs <outdir> slides-<name>; toolkit/fixscan.py cleans phone scans (most BG résumés are CamScanner photos). Dense typed pages: split into halves with card_css width-fixed cards.",
-  "rotation_done": [
-    "calculateur (rang estimé)",
-    "ressources",
-    "notes à viser",
-    "places 2026",
-    "chapitres du concours",
-    "apprendre à apprendre"
-  ],
-  "slideshow_docs_rejected": [
-    "Atomistique - Révision - PC (photographed book chapter with fingers in frame)",
-    "Chimie organique 2 (résumé) BG (blue-tinted CamScanner, 91 pages)",
-    "Résumé en 30 fiches (Daniel Fredon) PC/PT: published book, avoid"
+    "places video (8 days)": {
+     "tiktok": {
+      "views": 194,
+      "avg_watch_s": 2.0,
+      "shares": 1
+     }
+    },
+    "verdict": "5 site-demo videos in a row sit at 1.8-2.0 s on TikTok whatever the hook (number, payoff, relatable question). The one slideshow holds 4.25 s and has the most views (253). The site-demo format itself is the problem, not the hook."
+   },
+   {
+    "measured": "2026-11-30 (routine)",
+    "slideshows TikTok (posted by Rayen with trending sounds)": {
+     "fiche-algos-mp (9 days)": {
+      "views": 260,
+      "avg_watch_s": 4.27,
+      "shares": 2
+     },
+     "genetique-bg (2 days)": {
+      "views": 224,
+      "avg_watch_s": 4.02,
+      "likes": 14,
+      "shares": 2
+     },
+     "memento-sql (1 day)": {
+      "views": 151,
+      "avg_watch_s": 3.48,
+      "shares": 1,
+      "comments": 1
+     }
+    },
+    "videos TikTok": {
+     "apprendre (5 days)": {
+      "views": 159,
+      "avg_watch_s": 2.1
+     },
+     "chapitres (8 days)": {
+      "views": 136,
+      "avg_watch_s": 1.83
+     }
+    },
+    "carousels IG/FB": "near zero: IG 0 views reported, FB 2-7 impressions per carousel; FB video reels reach ~230-250",
+    "comments": "first real comment: Facebook Exam chapters video (\"Pc\"), Rayen answered with the PC chapters; 1 TikTok comment on the SQL slideshow",
+    "verdict": "Over 2 weeks, 3/3 TikTok slideshows hold 3.5-4.3 s vs 1.8-2.1 s for every video, with more likes and shares. Rule met: switch to 2 slideshows + 1 video per week."
+   },
+   {
+    "measured": "2026-12-12 (manual run, routine disabled by the system on 1 Dec: ended_reason account_contained)",
+    "tiktok": {
+     "genetique-bg slideshow": {
+      "views": 332,
+      "avg_watch_s": 3.77,
+      "shares": 2
+     },
+     "electromag-pc slideshow": {
+      "views": 348,
+      "avg_watch_s": 3.51,
+      "comments": 1
+     },
+     "diagrammes-phases-mp slideshow": {
+      "views": 303,
+      "avg_watch_s": 3.22
+     },
+     "memento-sql slideshow": {
+      "views": 238,
+      "avg_watch_s": 4.19
+     },
+     "dix-sur-dix card video": {
+      "views": 216,
+      "avg_watch_s": 2.47,
+      "comments": 2
+     },
+     "apprendre site video": {
+      "views": 176,
+      "avg_watch_s": 1.51
+     },
+     "chapitres site video": {
+      "views": 141,
+      "avg_watch_s": 1.24
+     }
+    },
+    "verdict": "Slideshows stay ahead (3.2-4.2 s, 238-348 views). The card video (2.47 s, 2 comments) is the best video so far, ~65% above site demos: keep videos as information cards."
+   },
+   {
+    "measured": "2026-12-14 and 2026-12-17 (routine)",
+    "status": "Buffer connector unavailable (needs re-sign-in): no analytics read, nothing scheduled. Wed 23 Dec maths card video prepared and pushed, waiting to be scheduled."
+   },
+   {
+    "measured": "2026-12-21 (routine)",
+    "tiktok": {
+     "physique-top card video": {
+      "views": 550,
+      "avg_watch_s": 2.07,
+      "likes": 9,
+      "reach": 543
+     }
+    },
+    "instagram": {
+     "physique-top reel": {
+      "views": 124,
+      "avg_watch_s": 4.04,
+      "saves": 3,
+      "likes": 5
+     },
+     "automatique-t carousel": {
+      "views": 5,
+      "reach": 1
+     },
+     "biochimie-bg carousel": {
+      "views": 1,
+      "reach": 1
+     }
+    },
+    "facebook": {
+     "physique-top reel": {
+      "impressions": 241,
+      "reach": 219,
+      "reactions": 1
+     },
+     "automatique-t carousel": {
+      "impressions": 0
+     },
+     "biochimie-bg carousel": {
+      "impressions": 0
+     }
+    },
+    "not_available": "TikTok slideshows of 19-20 Dec were posted by Rayen by hand, so Buffer has no metrics for them.",
+    "verdict": "Physics card video got the best TikTok reach so far (550 views, 2x the 10/10 card) but 2.07 s average watch. Instagram reel held 4.04 s with 3 saves. Instagram and Facebook carousels reached almost nobody (0-5 views): photo carousels get little reach on these young accounts, while reels do."
+   }
   ]
+ },
+ "strategy": {
+  "current": [
+   "Weekly mix: 2 slideshows (Sat 14:00, Sun 13:00) + 1 video (Wed 20:00), one post per day. Slideshows = real documents from prep-upp.com/ressources, TikTok posted by Rayen with a trending sound.",
+   "Videos: stop filming the site UI as the main content; test information-card videos (one saveable fact per beat, like a slideshow) starting Wed 2 Dec",
+   "First frame: the real app on screen plus a big number, with no title card (being tested on Places 2026)",
+   "Hook: motion or a number on screen in the first second (never a text-only screen)",
+   "Length: 15 to 18 s (shorter raised the watch share from 9.4% to 15.2%)",
+   "TikTok first (10x Instagram's views)",
+   "One tool per video, starting with its most visual moment"
+  ],
+  "experiments_to_try": [
+   "Real app visible from frame 0 instead of a full-screen title card: testing on Places 2026 (Wed 18 Nov); compare its seconds watched with the ~3 s baseline",
+   "Question as the caption's first line instead of a statement: testing on Target grades (Sun 15 Nov)",
+   "If people still leave at ~3 s: start the video on the payoff (the result screen) and show how to get it afterwards",
+   "Document slideshows (résumés, fiches, TD from prep-upp.com/ressources) alongside the site demos: first one is the MP algorithms sheet (Sat 21 Nov); compare saves and shares with the demos",
+   "Payoff-first opening (10/10 on Exam chapters, Sun 22 Nov): compare seconds watched with Target grades (3.3 s) and Places (1.7 s)",
+   "Second slideshow in the same week (Sun 29 Nov) to confirm the slideshow result is not a one-off",
+   "Card video \"10/10\" (Wed 2 Dec): chapters present at every session 2017-2026 per filière, no site UI; compare TikTok seconds watched with the ~1.9 s site demos and the 4.25 s slideshow",
+   "Weekend slideshows as Instagram/Facebook reels (8 slides x ~2 s + original 120 BPM track) instead of photo carousels, since carousels reached 0-5 people on 19-20 Dec."
+  ],
+  "changelog": [
+   "9 Nov 2026: switched from text hooks / 31.5 s to motion-or-number hooks / 15-22 s, after a 3 s average watch time on the « 6 outils » reel",
+   "12 Nov 2026: added a first-frame rule (real app + number from frame 0, no title card), after the rolling-number hook raised the watch share but not the ~3 s seconds watched (preliminary data)",
+   "14 Nov 2026: target length narrowed from 15-22 s to 15-18 s, after the 21 s calculator reel's watch share beat the 31.5 s reel's by 5.8 pts while the seconds watched stayed ~3 s; pinned-comment experiment reworded after zero comments on 6 posts",
+   "15 Nov 2026: stopped generated music (audience feedback: « Lsott madhabik tehki nta wlla haja wllla aala9al chouf 8onneya tanja7 »). Instagram/Facebook now use produced CC BY tracks (Sascha Ende); TikTok goes through the user's PC with a trending sound added in TikTok Studio. Added document slideshows from the site's resources.",
+   "2026-11-15: Résumés/cours/TD now go out as photo carousels (IG/FB via Buffer, TikTok photo post via the PC with a trending sound), starting with the MP algorithms sheet. Videos stay for site features.",
+   "2026-11-15: TikTok videos are now beat-synced to a chosen trending song (cuts mapped to its measured beats, PC task adds the exact sound at a given start point). Slideshows keep a free trending pick by mood.",
+   "2026-11-15: back to music inside the video, now original tracks generated with ACE-Step 1.5 in the style of that week's viral songs (no default style). Places uses a UK house track inspired by \"Ramalama (Bang Bang)\".",
+   "19 Nov 2026: payoff-first hook (Exam chapters), question as caption first line kept; pinned-comment experiment dropped (needs paid Buffer plan).",
+   "23 Nov 2026 (routine): week of 25-29 Nov = 1 video (Wed) + 2 slideshows (Sat, Sun), after the first slideshow beat every video on TikTok watch time.",
+   "26 Nov 2026 (routine): site-demo hooks exhausted (all ~1.9 s); Wed 2 Dec becomes an information-card video built from the chapters data.",
+   "30 Nov 2026 (routine): switched to 2 slideshows + 1 video per week after 2 weeks of data (slideshows ~2x the watch time of videos on TikTok).",
+   "2026-12-21: scheduled MP algebra (Sat 26) and NumPy memento (Sun 27) slideshows; Wed 23 maths card already scheduled. Carousel reach on IG/FB near zero: test slideshow reels next week."
+  ]
+ },
+ "dashboard": {
+  "slug": "f1c7aaf8-d5a8-494b-9fd4-05c26ecf3835",
+  "url": "https://claude.ai/artifact/Wreee4uZ7pQsL9xzqxLxwN",
+  "note": "After each run: python3 toolkit/dashboard_files.py, then upload_asset videos.json and strategie.json and update datasets/videos and datasets/strategie with the new urls and updated.at."
+ },
+ "langue": "Write lessons, strategy, experiments, changelog and the dashboard fields (nom, accroche, musique) in English: they are shown as-is on the user's dashboard. Post captions stay in French for the audience.",
+ "tiktok_route": {
+  "since": "2026-11-15 (evening)",
+  "route": "Buffer, like Instagram and Facebook. Music is now inside the videos, so no TikTok in-app sound is needed. The PC scheduled task \"Prep'Up TikTok posting\" is DISABLED; do not use it.",
+  "slideshows": "TikTok photo slideshows: queue in Buffer with schedulingType \"notification\" (Buffer reminder). At the slot Rayen gets a notification, finishes the post in the TikTok phone app with a trending sound of his choice, and posts it himself. Videos (music inside) stay automatic."
+ },
+ "beat_sync": {
+  "method": "Videos for TikTok: pick a trending song (tokchart.com / charts), get its measured beat positions (AcousticBrainz low-level API, by MusicBrainz id), choose a start second where a beat falls within ~15 ms and tempo is steady, write the real beat times relative to that start into a beats JSON, render with BEATMAP=<json> node render.cjs (composition beat k at 0.5 s is shown exactly on real beat k), upload silent, and put tiktok.sound {search, artist, start_at} so the PC task adds that exact sound at that start point. Never embed the song audio. UPDATE 15 Nov: TikTok library sounds are ~1:00 clips at an unknown point in the song, so the start point cannot be set exactly. The video is tempo-matched to the measured beats; the PC task adds the official sound and stops, and Rayen drags the sound by ear so the first cut hits a beat, then clicks Schedule (tempo match keeps all later cuts on the beat).",
+  "since": "2026-11-15",
+  "status": "replaced on 2026-11-15 by music_method (music generated inside the video); kept for reference"
+ },
+ "music_method": {
+  "since": "2026-11-15",
+  "rule": "No default style. For each new video: check what is viral on TikTok that week (tokchart.com US + worldwide), pick a song whose energy fits the video, write an ACE-Step caption describing its STYLE only (genre, groove, instruments, energy; never the title, artist, lyrics or melody), generate 2-3 candidates at the video grid BPM (120) with toolkit/gen_music.py, fit with toolkit/fit_music.py, keep the one with the clearest beat, and note inspired_by in the video entry. Different style from the previous videos when possible.",
+  "why": "Rayen: music must feel like current viral songs; audience disliked the generic synth tracks; TikTok library sounds could not be synced."
+ },
+ "routine": {
+  "name": "Prep'Up content routine",
+  "id": "trig_01WSEcRtxXvd3yERtNw8H3xG",
+  "schedule": "Mon and Thu 10:12 Africa/Tunis",
+  "mode": "autonomous: analytics, plan, make and schedule videos (Wed, Sun) and slideshows (Sat), pick the music, update dashboard, one push notification",
+  "since": "2026-11-19",
+  "asked_by": "Rayen: \"make this as a routine, just do what feels right\"",
+  "status": "ACTIVE again since 2026-12-12 (Rayen re-enabled it on claude.ai). Prompt updated: Wed = information-card video, Sat + Sun = document slideshows; one post at a time with duplicate checks."
+ },
+ "slideshow_source_rule": {
+  "since": "2026-11-21",
+  "rule": "Slideshow content comes ONLY from documents listed on prep-upp.com/ressources (résumés, fiches, cours, TD, annales). Never from other sites. Always credit the document author/school on the end card and point to prep-upp.com/ressources in the caption.",
+  "asked_by": "Rayen"
+ },
+ "slideshow_docs_used": [
+  "Algorithmes à connaître - Fiche (Mementos)",
+  "Génétique 2 (résumé)",
+  "Mémento SQL - Fiche (Mementos)",
+  "Électromagnétisme - Cours - PC",
+  "Diagrammes de phase de corps purs - Résumé manuscrit - MP",
+  "Automatique et conception - Résumé",
+  "Biochimie (résumé)",
+  "Structures algébriques - Cours manuscrit (groupes, sous-groupes) - MP",
+  "Mémento NumPy / Matplotlib - Fiche (Mementos)"
+ ],
+ "slideshow_tools": "toolkit/make_slides.py <spec.json> (specs in toolkit/slide-specs/) + node shoot-slides.cjs <outdir> slides-<name>; toolkit/fixscan.py cleans phone scans (most BG résumés are CamScanner photos). Dense typed pages: split into halves with card_css width-fixed cards.",
+ "rotation_done": [
+  "calculateur (rang estimé)",
+  "ressources",
+  "notes à viser",
+  "places 2026",
+  "chapitres du concours",
+  "apprendre à apprendre"
+ ],
+ "slideshow_docs_rejected": [
+  "Atomistique - Révision - PC (photographed book chapter with fingers in frame)",
+  "Chimie organique 2 (résumé) BG (blue-tinted CamScanner, 91 pages)",
+  "Résumé en 30 fiches (Daniel Fredon) PC/PT: published book, avoid"
+ ]
 }
