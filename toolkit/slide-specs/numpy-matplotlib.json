@@ -1,0 +1,12 @@
+{"name": "numpy-matplotlib",
+ "pages": ["/home/user/media-work/docs/numpy/s1.png", "/home/user/media-work/docs/numpy/s2.png", "/home/user/media-work/docs/numpy/s5.png", "/home/user/media-work/docs/numpy/s6.png", "/home/user/media-work/docs/numpy/s3.png", "/home/user/media-work/docs/numpy/s4.png"],
+ "labels": ["Matplotlib · tracer une courbe", "Créer un tableau · shape, size", "ndarray ↔ liste · Extraire une sous-matrice", "Opérations · Produit matriciel · Transposée", "sum, min, max · numpy.linalg", "scipy : odeint et quad"],
+ "pill": "Mémento · Informatique · 2ème année",
+ "title_html": "<span class=\"grad-text\">NumPy</span> et Matplotlib sur une page",
+ "chips": ["np.array", "linspace", "la.solve", "la.eig", "odeint", "plt.plot"],
+ "meta": "1 page · MP, PC, T, BG",
+ "end_title_html": "D'autres mémentos, cours et TD <span class=\"grad-text\">par filière</span>",
+ "end_more": "MP, PC, T, BG · 1ère et 2ème année",
+ "credit": "Mémento NumPy / Matplotlib · partagé sur prep-upp.com/ressources",
+ "crop": [0, 0, 1, 1],
+ "card_css": ".page .card{left:50px;right:50px;width:auto;transform:none;height:auto;top:50%;translate:0 -50%} .page .card img{width:100%;height:auto;max-height:1040px;object-fit:contain}"}

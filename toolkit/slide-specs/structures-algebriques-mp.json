@@ -1,0 +1,11 @@
+{"name": "structures-algebriques-mp",
+ "pages": ["/home/user/media-work/docs/algebre/p1.png", "/home/user/media-work/docs/algebre/p3.png", "/home/user/media-work/docs/algebre/p5.png", "/home/user/media-work/docs/algebre/p9.png", "/home/user/media-work/docs/algebre/p12.png", "/home/user/media-work/docs/algebre/p14.png"],
+ "labels": ["Sous-groupes · Intersection", "Sous-groupes de (ℤ, +) : H = aℤ", "Anneaux · Définition et exemples", "Binôme de Newton dans un anneau", "Diviseurs de zéro · Anneau intègre", "Corps · Sous-corps"],
+ "pill": "Cours manuscrit · MP 1ère année · Maths",
+ "title_html": "Groupes, anneaux, corps : <span class=\"grad-text\">l'essentiel</span>",
+ "chips": ["Sous-groupe", "aℤ", "Anneau", "Binôme", "Inversibles", "Anneau intègre", "Corps"],
+ "meta": "Cours manuscrit · 16 pages",
+ "end_title_html": "D'autres résumés, cours et TD <span class=\"grad-text\">par filière</span>",
+ "end_more": "MP, PC, T, BG · 1ère et 2ème année",
+ "credit": "Cours manuscrit : Structures algébriques (MP 1) · partagé sur prep-upp.com/ressources",
+ "crop": [0.0, 0.005, 1.0, 0.995]}
