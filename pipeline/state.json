@@ -41,7 +41,8 @@
   "The container can be reset between runs (site repo and ACE-Step model wiped): setup.sh now re-clones the site; the model reinstall takes ~10 min.",
   "12 Dec: information-card video (10/10) reached 2.47 s and 2 comments, vs 1.2-1.5 s for site demos. Videos stay as data cards from the chapters data. The routine was disabled by the system on 1 Dec (account_contained): no posts were scheduled 7-13 Dec.",
   "17 Dec: the Buffer connector can stay broken in a long-lived session after a reconnect; on 21 Dec it loaded again in this session. Rayen wants everything in this one session: if Buffer fails, do the content, notify him to reconnect, and schedule here when he replies.",
-  "21 Dec: Instagram/Facebook photo carousels reached 0-5 people, while the physics reel reached 97 on Instagram and 219 on Facebook. Reels get distributed, carousels barely. Experiment: also post the weekend slideshows as short slideshow reels (images + original music) on Instagram/Facebook."
+  "21 Dec: Instagram/Facebook photo carousels reached 0-5 people, while the physics reel reached 97 on Instagram and 219 on Facebook. Reels get distributed, carousels barely. Experiment: also post the weekend slideshows as short slideshow reels (images + original music) on Instagram/Facebook.",
+  "24 Dec: third card video in a row at ~2 s average watch on TikTok (2.47, 2.07, 1.75 s) while Facebook reels hold ~220-240 reach each. If the chimie video (30 Dec) also stays under 2.5 s, replace the Wednesday card video on TikTok with a third slideshow and keep the card video for Instagram/Facebook reels."
  ],
  "videos": [
   {
@@ -493,6 +494,33 @@
     "type": "photos",
     "status": "Buffer reminder"
    }
+  },
+  {
+   "file": "videos/prepup-chimie-top.mp4",
+   "tool": "chapitres du concours (data cards)",
+   "kind": "information-card video",
+   "slot": "wed 2026-12-30 20:00",
+   "nom": "Chemistry top chapters",
+   "match": "Le diagramme de Pourbaix tombe dans les 4 filières, tu le maîtrises ?",
+   "duree_s": 15.5,
+   "accroche": "\"Chimie · Les chapitres qui tombent le plus\" + MP card on frame 0; caption hook: Pourbaix in all 4 filières",
+   "musique": "Original AI sped-up electropop, ACE-Step 1.5",
+   "music_generated": {
+    "model": "ACE-Step 1.5 turbo",
+    "caption": "Viral TikTok sped-up electropop, huge stomping handclaps on every beat, punchy distorted synth bass, bright retro synth stabs, chopped airy vocal ad-libs, driving four-on-the-floor kick, euphoric hands-up energy, crisp modern mix",
+    "bpm": 120,
+    "key": "A minor",
+    "seed": 203,
+    "inspired_by": "sped-up electropop trend on TikTok in December 2026: style only",
+    "wav": "music/chimie-top-electropop.wav",
+    "chosen_by": "clearest beat of 3 seeds (onset autocorr 0.42 @0.5 s, 0.38 @1 s; seeds 11 and 47 weaker)"
+   },
+   "buffer_posts": {
+    "tiktok": "6b2cec7df4651c6202ec1d3a",
+    "instagram": "6b2cec8ecf4001168b6bc790",
+    "facebook": "6b2cec96b187c1e57cb1d49a",
+    "asset": "6b2ce5d9a058d7495b468026"
+   }
   }
  ],
  "music_used": [
@@ -506,7 +534,8 @@
   "ACE-Step Latin pop / moombahton – apprendre",
   "ACE-Step Brazilian funk montagem – dix-sur-dix",
   "ACE-Step R&B-pop – physique-top",
-  "ACE-Step festive pop – maths-top"
+  "ACE-Step festive pop – maths-top",
+  "ACE-Step sped-up electropop – chimie-top"
  ],
  "analytics": {
   "how": "Before each new video: pull sent posts with metrics from Buffer, record them per video and platform, compare videos, then update 'lessons' and 'strategy'. Metrics refresh about daily: treat posts younger than 48 h as preliminary.",
@@ -847,6 +876,26 @@
     },
     "not_available": "TikTok slideshows of 19-20 Dec were posted by Rayen by hand, so Buffer has no metrics for them.",
     "verdict": "Physics card video got the best TikTok reach so far (550 views, 2x the 10/10 card) but 2.07 s average watch. Instagram reel held 4.04 s with 3 saves. Instagram and Facebook carousels reached almost nobody (0-5 views): photo carousels get little reach on these young accounts, while reels do."
+   },
+   {
+    "measured": "2026-12-24 (routine, ~14 h after posting)",
+    "tiktok": {
+     "maths-top card video": {
+      "views": 121,
+      "avg_watch_s": 1.75,
+      "likes": 1
+     }
+    },
+    "facebook": {
+     "maths-top reel": {
+      "impressions": 249,
+      "reach": 236
+     }
+    },
+    "instagram": {
+     "maths-top reel": "metrics not yet available"
+    },
+    "verdict": "Maths card video is weak on TikTok so far (121 views, 1.75 s) on Christmas Eve; Facebook reel reach stays steady (~240). Card videos average ~2 s on TikTok vs 3.2-4.2 s for slideshows: slideshows remain the stronger TikTok format."
    }
   ]
  },
@@ -882,7 +931,8 @@
    "23 Nov 2026 (routine): week of 25-29 Nov = 1 video (Wed) + 2 slideshows (Sat, Sun), after the first slideshow beat every video on TikTok watch time.",
    "26 Nov 2026 (routine): site-demo hooks exhausted (all ~1.9 s); Wed 2 Dec becomes an information-card video built from the chapters data.",
    "30 Nov 2026 (routine): switched to 2 slideshows + 1 video per week after 2 weeks of data (slideshows ~2x the watch time of videos on TikTok).",
-   "2026-12-21: scheduled MP algebra (Sat 26) and NumPy memento (Sun 27) slideshows; Wed 23 maths card already scheduled. Carousel reach on IG/FB near zero: test slideshow reels next week."
+   "2026-12-21: scheduled MP algebra (Sat 26) and NumPy memento (Sun 27) slideshows; Wed 23 maths card already scheduled. Carousel reach on IG/FB near zero: test slideshow reels next week.",
+   "2026-12-24: scheduled Wed 30 chimie card video (Pourbaix in all 4 filières hook, sped-up electropop). Week of 26-30 Dec fully scheduled."
   ]
  },
  "dashboard": {
